@@ -1,7 +1,7 @@
 /* Klar! German A1 – offline support.
    The page and icons are stored on install; audio bundles are stored the first time they play
    or when the learner taps "Download audio for offline use". */
-const VERSION = "0931813f35";
+const VERSION = "0e51ca5aa9";
 const CORE = "klar-core-" + VERSION;
 const AUDIO = "klar-audio-v1";          // kept across versions; bundles are replaced when their size changes
 const FONTS = "klar-fonts-v1";
