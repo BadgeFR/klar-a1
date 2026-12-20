@@ -335,12 +335,18 @@ a.ccard:hover { border-color: var(--ink); }
 .keys button { width: 40px; height: 40px; border-radius: 6px; border: 0; background: var(--surface); color: var(--ink); font-size: 19px; font-weight: 600; cursor: pointer; }
 .keys button:hover { background: var(--marker); color: #16202d; }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); top: calc(16px + env(safe-area-inset-top, 0px)); z-index: 50; background: var(--btn); color: var(--btn-ink); padding: 10px 16px; border-radius: 8px; font-size: 15px; max-width: calc(100vw - 32px); box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+
+/* Fast-path badge */
+.fbadge { display: inline-flex; align-items: center; justify-content: center; width: 1.25em; height: 1.25em; margin-right: .4em;
+  border-radius: 50%; background: #12a150; color: #fff; font-family: var(--font-label); font-weight: 800; font-size: .8em;
+  line-height: 1; vertical-align: .12em; flex: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.ch-toc a .fbadge, .subnav a .fbadge { font-size: 11px; width: 16px; height: 16px; margin-right: 5px; vertical-align: 1px; }
 </style>
 <div class="topbar"><button type="button" class="menu-btn" aria-label="Open menu">Menu</button><span class="t">Klar! German A1</span></div>
 <div class="shell">
 <aside class="rail" aria-label="Chapters">
 <a class="brand" href="#home"><b>Klar!</b><span>German A1 · A2</span></a>
-<nav><ul class="navlist"><li><a href="#home"><span class="num">⌂</span><span>Start page &amp; plan</span><span class="prog"></span></a></li><li class="nav-h">A1</li><li><a href="#ch0"><span class="num">0</span><span>Start here</span><span class="prog"></span></a><ul class="subnav" data-for="ch0" hidden><li><a href="#ch0" data-sec="c0-ideas">How German works: 4 big ideas</a></li><li><a href="#ch0" data-sec="c0-sounds">Pronunciation: 12 rules</a></li><li><a href="#ch0" data-sec="c0-gender">der, die, das: survival rules</a></li><li><a href="#ch0" data-sec="c0-class">Classroom German</a></li><li><a href="#ch0" data-sec="c0-vocab">Vocabulary trainer</a></li></ul></li><li><a href="#ch1"><span class="num">1</span><span>Me and the others</span><span class="prog"></span></a><ul class="subnav" data-for="ch1" hidden><li><a href="#ch1" data-sec="c1-hello">Hello, goodbye, how are you?</a></li><li><a href="#ch1" data-sec="c1-verbs">Grammar: I, you, he… and the present tense</a></li><li><a href="#ch1" data-sec="c1-order">Grammar: word order and questions</a></li><li><a href="#ch1" data-sec="c1-intro">Introducing yourself</a></li><li><a href="#ch1" data-sec="c1-countries">Countries, languages, nationalities</a></li><li><a href="#ch1" data-sec="c1-numbers">Numbers, phone numbers, age</a></li><li><a href="#ch1" data-sec="c1-abc">The alphabet and spelling</a></li><li><a href="#ch1" data-sec="c1-nouns">Nouns in class: gender and plural</a></li><li><a href="#ch1" data-sec="c1-vocab">Vocabulary</a></li><li><a href="#ch1" data-sec="c1-trainer">Vocabulary trainer</a></li><li><a href="#ch1" data-sec="c1-translate">Translation practice</a></li><li><a href="#ch1" data-sec="c1-test">Chapter test</a></li><li><a href="#ch1" data-sec="c1-memo">Memorize: your 12 sentences</a></li></ul></li><li><a href="#ch2"><span class="num">2</span><span>People and things</span><span class="prog"></span></a><ul class="subnav" data-for="ch2" hidden><li><a href="#ch2" data-sec="c2-articles">Grammar: der, ein, kein</a></li><li><a href="#ch2" data-sec="c2-akk">Grammar: the accusative, step by step</a></li><li><a href="#ch2" data-sec="c2-family">Family and possessives (my, your, his…)</a></li><li><a href="#ch2" data-sec="c2-past">Then and now: hatte, und / aber / oder</a></li><li><a href="#ch2" data-sec="c2-restaurant">In the restaurant</a></li><li><a href="#ch2" data-sec="c2-vocab">Vocabulary</a></li><li><a href="#ch2" data-sec="c2-trainer">Vocabulary trainer</a></li><li><a href="#ch2" data-sec="c2-translate">Translation practice</a></li><li><a href="#ch2" data-sec="c2-test">Chapter test</a></li><li><a href="#ch2" data-sec="c2-memo">Memorize</a></li></ul></li><li><a href="#ch3"><span class="num">3</span><span>Student life</span><span class="prog"></span></a><ul class="subnav" data-for="ch3" hidden><li><a href="#ch3" data-sec="c3-time">Telling the time</a></li><li><a href="#ch3" data-sec="c3-appointments">Appointments: making and cancelling</a></li><li><a href="#ch3" data-sec="c3-shopping">At the supermarket</a></li><li><a href="#ch3" data-sec="c3-past">Grammar: was and had (war, hatte)</a></li><li><a href="#ch3" data-sec="c3-pron">Grammar: me, you, him… (accusative pronouns)</a></li><li><a href="#ch3" data-sec="c3-weekend">Weekend and weather</a></li><li><a href="#ch3" data-sec="c3-vocab">Vocabulary</a></li><li><a href="#ch3" data-sec="c3-trainer">Vocabulary trainer</a></li><li><a href="#ch3" data-sec="c3-translate">Translation practice</a></li><li><a href="#ch3" data-sec="c3-test">Chapter test</a></li><li><a href="#ch3" data-sec="c3-memo">Memorize</a></li></ul></li><li><a href="#ch4"><span class="num">4</span><span>Work meets culture</span><span class="prog"></span></a><ul class="subnav" data-for="ch4" hidden><li><a href="#ch4" data-sec="c4-modal">Grammar: modal verbs</a></li><li><a href="#ch4" data-sec="c4-denn">Giving reasons: Warum? – …, denn …</a></li><li><a href="#ch4" data-sec="c4-dates">Months, seasons, dates, birthdays</a></li><li><a href="#ch4" data-sec="c4-vocab">Vocabulary</a></li><li><a href="#ch4" data-sec="c4-trainer">Vocabulary trainer</a></li><li><a href="#ch4" data-sec="c4-translate">Translation practice</a></li><li><a href="#ch4" data-sec="c4-test">Chapter test</a></li><li><a href="#ch4" data-sec="c4-memo">Memorize</a></li></ul></li><li><a href="#ch5"><span class="num">5</span><span>Games and fun</span><span class="prog"></span></a><ul class="subnav" data-for="ch5" hidden><li><a href="#ch5" data-sec="c5-vowel">Grammar: verbs that change their vowel</a></li><li><a href="#ch5" data-sec="c5-gern">I like it: gern, lieber, nicht gern</a></li><li><a href="#ch5" data-sec="c5-sep">Grammar: separable verbs</a></li><li><a href="#ch5" data-sec="c5-perfekt">Grammar: the Perfekt (part 1)</a></li><li><a href="#ch5" data-sec="c5-vocab">Vocabulary</a></li><li><a href="#ch5" data-sec="c5-trainer">Vocabulary trainer</a></li><li><a href="#ch5" data-sec="c5-translate">Translation practice</a></li><li><a href="#ch5" data-sec="c5-test">Chapter test</a></li><li><a href="#ch5" data-sec="c5-memo">Memorize</a></li></ul></li><li><a href="#ch6"><span class="num">6</span><span>Finally a room</span><span class="prog"></span></a><ul class="subnav" data-for="ch6" hidden><li><a href="#ch6" data-sec="c6-perfekt">Grammar: the Perfekt (part 2)</a></li><li><a href="#ch6" data-sec="c6-room">My room: furniture and opinions</a></li><li><a href="#ch6" data-sec="c6-dativ">Grammar: Where is it? The dative</a></li><li><a href="#ch6" data-sec="c6-vocab">Vocabulary</a></li><li><a href="#ch6" data-sec="c6-trainer">Vocabulary trainer</a></li><li><a href="#ch6" data-sec="c6-translate">Translation practice</a></li><li><a href="#ch6" data-sec="c6-test">Chapter test</a></li><li><a href="#ch6" data-sec="c6-memo">Memorize</a></li></ul></li><li><a href="#ch7"><span class="num">7</span><span>Clothes make friends</span><span class="prog"></span></a><ul class="subnav" data-for="ch7" hidden><li><a href="#ch7" data-sec="c7-imp">Grammar: the imperative (commands and requests)</a></li><li><a href="#ch7" data-sec="c7-suggest">Suggestions and polite requests</a></li><li><a href="#ch7" data-sec="c7-clothes">Clothes and colours</a></li><li><a href="#ch7" data-sec="c7-vocab">Vocabulary</a></li><li><a href="#ch7" data-sec="c7-trainer">Vocabulary trainer</a></li><li><a href="#ch7" data-sec="c7-translate">Translation practice</a></li><li><a href="#ch7" data-sec="c7-test">Chapter test</a></li><li><a href="#ch7" data-sec="c7-memo">Memorize</a></li></ul></li><li><a href="#ch8"><span class="num">8</span><span>Hello Switzerland</span><span class="prog"></span></a><ul class="subnav" data-for="ch8" hidden><li><a href="#ch8" data-sec="c8-swiss">Switzerland in a nutshell</a></li><li><a href="#ch8" data-sec="c8-transport">Transport: mit + dative</a></li><li><a href="#ch8" data-sec="c8-wowohin">Grammar: wo? or wohin? (dative or accusative)</a></li><li><a href="#ch8" data-sec="c8-directions">Asking for and giving directions</a></li><li><a href="#ch8" data-sec="c8-more">Thanks, apologies, small words and the future</a></li><li><a href="#ch8" data-sec="c8-vocab">Vocabulary</a></li><li><a href="#ch8" data-sec="c8-trainer">Vocabulary trainer</a></li><li><a href="#ch8" data-sec="c8-translate">Translation practice</a></li><li><a href="#ch8" data-sec="c8-test">Chapter test</a></li><li><a href="#ch8" data-sec="c8-memo">Memorize</a></li></ul></li><li><a href="#ch9"><span class="num">9</span><span>A1 exam training</span><span class="prog"></span></a><ul class="subnav" data-for="ch9" hidden><li><a href="#ch9" data-sec="c9-format">The exam at a glance</a></li><li><a href="#ch9" data-sec="c9-dativ">Grammar: mir, dir, ihm… (dative pronouns)</a></li><li><a href="#ch9" data-sec="c9-write">Schreiben: your writing toolkit</a></li><li><a href="#ch9" data-sec="c9-speak">Sprechen: the three tasks</a></li><li><a href="#ch9" data-sec="c9-mock-hoeren">Practice exam: Hören</a></li><li><a href="#ch9" data-sec="c9-mock-lesen">Practice exam: Lesen</a></li><li><a href="#ch9" data-sec="c9-mock-schreiben">Practice exam: Schreiben</a></li><li><a href="#ch9" data-sec="c9-vocab">Vocabulary</a></li><li><a href="#ch9" data-sec="c9-trainer">Vocabulary trainer</a></li><li><a href="#ch9" data-sec="c9-final">Final review: the whole A1 in 20 questions</a></li></ul></li><li class="nav-h">A2 · Lektionen 9–18</li><li><a href="#ch109"><span class="num">9</span><span>Celebrations</span><span class="prog"></span></a><ul class="subnav" data-for="ch109" hidden><li><a href="#ch109" data-sec="a9-a1">★ A1 reminder: the three cases</a></li><li><a href="#ch109" data-sec="a9-invite">★ Invitations and congratulations</a></li><li><a href="#ch109" data-sec="a9-pron">★ Grammar: mir, dir, ihm… and verbs with the dative</a></li><li><a href="#ch109" data-sec="a9-ndekl">Grammar: the n-declension (der Herr → den Herrn)</a></li><li><a href="#ch109" data-sec="a9-adj">★ Grammar: adjective endings after ein / kein / mein</a></li><li><a href="#ch109" data-sec="a9-fest">Festivals in Germany</a></li><li><a href="#ch109" data-sec="a9-vocab">Vocabulary</a></li><li><a href="#ch109" data-sec="a9-trainer">Vocabulary trainer</a></li><li><a href="#ch109" data-sec="a9-translate">Translation practice</a></li><li><a href="#ch109" data-sec="a9-test">Lektion test</a></li></ul></li><li><a href="#ch110"><span class="num">10</span><span>Finding a flat</span><span class="prog"></span></a><ul class="subnav" data-for="ch110" hidden><li><a href="#ch110" data-sec="a10-a1">★ A1 reminder: wo? and wohin?</a></li><li><a href="#ch110" data-sec="a10-flat">★ Talking about flats</a></li><li><a href="#ch110" data-sec="a10-comp">★ Grammar: comparing (größer, am größten)</a></li><li><a href="#ch110" data-sec="a10-poss">Grammar: Is it yours? (meiner, meins, meine)</a></li><li><a href="#ch110" data-sec="a10-wechsel">★ Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</a></li><li><a href="#ch110" data-sec="a10-aduso">Connectors: aber, denn, und, sondern, oder (ADUSO)</a></li><li><a href="#ch110" data-sec="a10-vocab">Vocabulary</a></li><li><a href="#ch110" data-sec="a10-trainer">Vocabulary trainer</a></li><li><a href="#ch110" data-sec="a10-translate">Translation practice</a></li><li><a href="#ch110" data-sec="a10-test">Lektion test</a></li></ul></li><li><a href="#ch111"><span class="num">11</span><span>Living in Cologne</span><span class="prog"></span></a><ul class="subnav" data-for="ch111" hidden><li><a href="#ch111" data-sec="a11-a1">★ A1 reminder: where is the verb?</a></li><li><a href="#ch111" data-sec="a11-weil">★ Grammar: weil and dass</a></li><li><a href="#ch111" data-sec="a11-refl">★ Grammar: reflexive verbs (sich)</a></li><li><a href="#ch111" data-sec="a11-prep">Grammar: verbs with prepositions (worauf? darauf)</a></li><li><a href="#ch111" data-sec="a11-adj">★ Grammar: adjective endings after der / die / das and without article</a></li><li><a href="#ch111" data-sec="a11-koeln">Cologne in a nutshell</a></li><li><a href="#ch111" data-sec="a11-vocab">Vocabulary</a></li><li><a href="#ch111" data-sec="a11-trainer">Vocabulary trainer</a></li><li><a href="#ch111" data-sec="a11-translate">Translation practice</a></li><li><a href="#ch111" data-sec="a11-test">Lektion test</a></li></ul></li><li><a href="#ch112"><span class="num">12</span><span>Money and the bank</span><span class="prog"></span></a><ul class="subnav" data-for="ch112" hidden><li><a href="#ch112" data-sec="a12-a1">★ A1 reminder: talking about the past</a></li><li><a href="#ch112" data-sec="a12-bank">★ At the bank: money verbs</a></li><li><a href="#ch112" data-sec="a12-praet">★ Grammar: the Präteritum</a></li><li><a href="#ch112" data-sec="a12-wenn">★ Grammar: wenn (if) and als (when, once in the past)</a></li><li><a href="#ch112" data-sec="a12-lost">Lost and found (from your lectures)</a></li><li><a href="#ch112" data-sec="a12-vocab">Vocabulary</a></li><li><a href="#ch112" data-sec="a12-trainer">Vocabulary trainer</a></li><li><a href="#ch112" data-sec="a12-translate">Translation practice</a></li><li><a href="#ch112" data-sec="a12-test">Lektion test</a></li></ul></li><li><a href="#ch113"><span class="num">13</span><span>Health</span><span class="prog"></span></a><ul class="subnav" data-for="ch113" hidden><li><a href="#ch113" data-sec="a13-a1">★ A1 reminder: modal verbs and the Nebensatz</a></li><li><a href="#ch113" data-sec="a13-body">★ What hurts? Saying where it hurts</a></li><li><a href="#ch113" data-sec="a13-doctor">★ At the doctor&#x27;s</a></li><li><a href="#ch113" data-sec="a13-seit">★ Grammar: seit(dem) and bis</a></li><li><a href="#ch113" data-sec="a13-modal">Grammar: what modal verbs really mean</a></li><li><a href="#ch113" data-sec="a13-deshalb">★ Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</a></li><li><a href="#ch113" data-sec="a13-zu">★ Grammar: zu + infinitive (advice)</a></li><li><a href="#ch113" data-sec="a13-healthy">What I do for my health (from your lectures)</a></li><li><a href="#ch113" data-sec="a13-vocab">Vocabulary</a></li><li><a href="#ch113" data-sec="a13-trainer">Vocabulary trainer</a></li><li><a href="#ch113" data-sec="a13-translate">Translation practice</a></li><li><a href="#ch113" data-sec="a13-test">Lektion test</a></li></ul></li><li><a href="#ch114"><span class="num">14</span><span>Munich, clothes, Oktoberfest</span><span class="prog"></span></a><ul class="subnav" data-for="ch114" hidden><li><a href="#ch114" data-sec="a14-a1">★ A1 reminder: the article endings</a></li><li><a href="#ch114" data-sec="a14-shop">★ In the clothes shop</a></li><li><a href="#ch114" data-sec="a14-welch">★ Grammar: welch- (which?) and dies- (this one)</a></li><li><a href="#ch114" data-sec="a14-jed">Grammar: jeder, alle, viele, wenige, einige</a></li><li><a href="#ch114" data-sec="a14-dim">Diminutives: -chen and -lein</a></li><li><a href="#ch114" data-sec="a14-oktober">Munich and the Oktoberfest (from your lectures)</a></li><li><a href="#ch114" data-sec="a14-vocab">Vocabulary</a></li><li><a href="#ch114" data-sec="a14-trainer">Vocabulary trainer</a></li><li><a href="#ch114" data-sec="a14-translate">Translation practice</a></li><li><a href="#ch114" data-sec="a14-test">Lektion test</a></li></ul></li><li><a href="#ch115"><span class="num">15</span><span>Vienna, films, festivals</span><span class="prog"></span></a><ul class="subnav" data-for="ch115" hidden><li><a href="#ch115" data-sec="a15-a1">★ A1 reminder: directions and prepositions</a></li><li><a href="#ch115" data-sec="a15-ob">★ Grammar: indirect questions (ob, wo, wann…)</a></li><li><a href="#ch115" data-sec="a15-order">Grammar: time before place</a></li><li><a href="#ch115" data-sec="a15-way">★ Directions in detail</a></li><li><a href="#ch115" data-sec="a15-vienna">Vienna, festivals and your favourite film</a></li><li><a href="#ch115" data-sec="a15-vocab">Vocabulary</a></li><li><a href="#ch115" data-sec="a15-trainer">Vocabulary trainer</a></li><li><a href="#ch115" data-sec="a15-translate">Translation practice</a></li><li><a href="#ch115" data-sec="a15-test">Lektion test</a></li></ul></li><li><a href="#ch116"><span class="num">16</span><span>Training or university?</span><span class="prog"></span></a><ul class="subnav" data-for="ch116" hidden><li><a href="#ch116" data-sec="a16-a1">★ A1 reminder: the Präteritum of haben, sein, modal verbs</a></li><li><a href="#ch116" data-sec="a16-k2">★ Grammar: Konjunktiv II (would, could, should)</a></li><li><a href="#ch116" data-sec="a16-rel">★ Grammar: relative clauses (the man who…)</a></li><li><a href="#ch116" data-sec="a16-gen">Grammar: the genitive (des Vaters)</a></li><li><a href="#ch116" data-sec="a16-school">The German school system and presenting</a></li><li><a href="#ch116" data-sec="a16-vocab">Vocabulary</a></li><li><a href="#ch116" data-sec="a16-trainer">Vocabulary trainer</a></li><li><a href="#ch116" data-sec="a16-translate">Translation practice</a></li><li><a href="#ch116" data-sec="a16-test">Lektion test</a></li></ul></li><li><a href="#ch117"><span class="num">17</span><span>Applying for jobs</span><span class="prog"></span></a><ul class="subnav" data-for="ch117" hidden><li><a href="#ch117" data-sec="a17-a1">★ A1 reminder: werden and the participle</a></li><li><a href="#ch117" data-sec="a17-cv">★ Describing your education and career</a></li><li><a href="#ch117" data-sec="a17-passiv">★ Grammar: the passive</a></li><li><a href="#ch117" data-sec="a17-vocab">Vocabulary</a></li><li><a href="#ch117" data-sec="a17-trainer">Vocabulary trainer</a></li><li><a href="#ch117" data-sec="a17-translate">Translation practice</a></li><li><a href="#ch117" data-sec="a17-test">Lektion test</a></li></ul></li><li><a href="#ch118"><span class="num">18</span><span>Holidays</span><span class="prog"></span></a><ul class="subnav" data-for="ch118" hidden><li><a href="#ch118" data-sec="a18-a1">★ Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</a></li><li><a href="#ch118" data-sec="a18-comp">★ Grammar: comparisons</a></li><li><a href="#ch118" data-sec="a18-wenn">★ Grammar: wenn and als for time</a></li><li><a href="#ch118" data-sec="a18-holiday">★ Describing a holiday</a></li><li><a href="#ch118" data-sec="a18-vocab">Vocabulary</a></li><li><a href="#ch118" data-sec="a18-trainer">Vocabulary trainer</a></li><li><a href="#ch118" data-sec="a18-translate">Translation practice</a></li><li><a href="#ch118" data-sec="a18-test">Lektion test</a></li></ul></li><li><a href="#ch119"><span class="num">B1</span><span>Ready for B1?</span><span class="prog"></span></a><ul class="subnav" data-for="ch119" hidden><li><a href="#ch119" data-sec="b1-how">★ How to use this test</a></li><li><a href="#ch119" data-sec="b1-cases">Part 1: cases, articles and adjectives</a></li><li><a href="#ch119" data-sec="b1-verbs">Part 2: verbs and tenses</a></li><li><a href="#ch119" data-sec="b1-sentences">Part 3: sentence structure</a></li><li><a href="#ch119" data-sec="b1-write">Part 4: write and translate</a></li><li><a href="#ch119" data-sec="b1-verbs-list">★ The irregular verbs (A1 + A2)</a></li><li><a href="#ch119" data-sec="b1-trainer">Verb trainer</a></li><li><a href="#ch119" data-sec="b1-cando">Checklist: I can …</a></li></ul></li><li><a href="#anki"><span class="num">A</span><span>Anki deck</span><span class="prog"></span></a></li></ul></nav>
+<nav><ul class="navlist"><li><a href="#home"><span class="num">⌂</span><span>Start page &amp; plan</span><span class="prog"></span></a></li><li class="nav-h">A1</li><li><a href="#ch0"><span class="num">0</span><span>Start here</span><span class="prog"></span></a><ul class="subnav" data-for="ch0" hidden><li><a href="#ch0" data-sec="c0-ideas"><span class="fbadge" title="Fast path: cover this">F</span>How German works: 4 big ideas</a></li><li><a href="#ch0" data-sec="c0-sounds">Pronunciation: 12 rules</a></li><li><a href="#ch0" data-sec="c0-gender"><span class="fbadge" title="Fast path: cover this">F</span>der, die, das: survival rules</a></li><li><a href="#ch0" data-sec="c0-class">Classroom German</a></li><li><a href="#ch0" data-sec="c0-vocab">Vocabulary trainer</a></li></ul></li><li><a href="#ch1"><span class="num">1</span><span>Me and the others</span><span class="prog"></span></a><ul class="subnav" data-for="ch1" hidden><li><a href="#ch1" data-sec="c1-hello">Hello, goodbye, how are you?</a></li><li><a href="#ch1" data-sec="c1-verbs"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: I, you, he… and the present tense</a></li><li><a href="#ch1" data-sec="c1-order"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: word order and questions</a></li><li><a href="#ch1" data-sec="c1-intro"><span class="fbadge" title="Fast path: cover this">F</span>Introducing yourself</a></li><li><a href="#ch1" data-sec="c1-countries">Countries, languages, nationalities</a></li><li><a href="#ch1" data-sec="c1-numbers">Numbers, phone numbers, age</a></li><li><a href="#ch1" data-sec="c1-abc">The alphabet and spelling</a></li><li><a href="#ch1" data-sec="c1-nouns"><span class="fbadge" title="Fast path: cover this">F</span>Nouns in class: gender and plural</a></li><li><a href="#ch1" data-sec="c1-vocab">Vocabulary</a></li><li><a href="#ch1" data-sec="c1-trainer">Vocabulary trainer</a></li><li><a href="#ch1" data-sec="c1-translate">Translation practice</a></li><li><a href="#ch1" data-sec="c1-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch1" data-sec="c1-memo">Memorize: your 12 sentences</a></li></ul></li><li><a href="#ch2"><span class="num">2</span><span>People and things</span><span class="prog"></span></a><ul class="subnav" data-for="ch2" hidden><li><a href="#ch2" data-sec="c2-articles"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: der, ein, kein</a></li><li><a href="#ch2" data-sec="c2-akk"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the accusative, step by step</a></li><li><a href="#ch2" data-sec="c2-family"><span class="fbadge" title="Fast path: cover this">F</span>Family and possessives (my, your, his…)</a></li><li><a href="#ch2" data-sec="c2-past">Then and now: hatte, und / aber / oder</a></li><li><a href="#ch2" data-sec="c2-restaurant">In the restaurant</a></li><li><a href="#ch2" data-sec="c2-vocab">Vocabulary</a></li><li><a href="#ch2" data-sec="c2-trainer">Vocabulary trainer</a></li><li><a href="#ch2" data-sec="c2-translate">Translation practice</a></li><li><a href="#ch2" data-sec="c2-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch2" data-sec="c2-memo">Memorize</a></li></ul></li><li><a href="#ch3"><span class="num">3</span><span>Student life</span><span class="prog"></span></a><ul class="subnav" data-for="ch3" hidden><li><a href="#ch3" data-sec="c3-time"><span class="fbadge" title="Fast path: cover this">F</span>Telling the time</a></li><li><a href="#ch3" data-sec="c3-appointments">Appointments: making and cancelling</a></li><li><a href="#ch3" data-sec="c3-shopping">At the supermarket</a></li><li><a href="#ch3" data-sec="c3-past"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: was and had (war, hatte)</a></li><li><a href="#ch3" data-sec="c3-pron"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: me, you, him… (accusative pronouns)</a></li><li><a href="#ch3" data-sec="c3-weekend">Weekend and weather</a></li><li><a href="#ch3" data-sec="c3-vocab">Vocabulary</a></li><li><a href="#ch3" data-sec="c3-trainer">Vocabulary trainer</a></li><li><a href="#ch3" data-sec="c3-translate">Translation practice</a></li><li><a href="#ch3" data-sec="c3-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch3" data-sec="c3-memo">Memorize</a></li></ul></li><li><a href="#ch4"><span class="num">4</span><span>Work meets culture</span><span class="prog"></span></a><ul class="subnav" data-for="ch4" hidden><li><a href="#ch4" data-sec="c4-modal"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: modal verbs</a></li><li><a href="#ch4" data-sec="c4-denn"><span class="fbadge" title="Fast path: cover this">F</span>Giving reasons: Warum? – …, denn …</a></li><li><a href="#ch4" data-sec="c4-dates">Months, seasons, dates, birthdays</a></li><li><a href="#ch4" data-sec="c4-vocab">Vocabulary</a></li><li><a href="#ch4" data-sec="c4-trainer">Vocabulary trainer</a></li><li><a href="#ch4" data-sec="c4-translate">Translation practice</a></li><li><a href="#ch4" data-sec="c4-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch4" data-sec="c4-memo">Memorize</a></li></ul></li><li><a href="#ch5"><span class="num">5</span><span>Games and fun</span><span class="prog"></span></a><ul class="subnav" data-for="ch5" hidden><li><a href="#ch5" data-sec="c5-vowel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: verbs that change their vowel</a></li><li><a href="#ch5" data-sec="c5-gern">I like it: gern, lieber, nicht gern</a></li><li><a href="#ch5" data-sec="c5-sep"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: separable verbs</a></li><li><a href="#ch5" data-sec="c5-perfekt"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 1)</a></li><li><a href="#ch5" data-sec="c5-vocab">Vocabulary</a></li><li><a href="#ch5" data-sec="c5-trainer">Vocabulary trainer</a></li><li><a href="#ch5" data-sec="c5-translate">Translation practice</a></li><li><a href="#ch5" data-sec="c5-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch5" data-sec="c5-memo">Memorize</a></li></ul></li><li><a href="#ch6"><span class="num">6</span><span>Finally a room</span><span class="prog"></span></a><ul class="subnav" data-for="ch6" hidden><li><a href="#ch6" data-sec="c6-perfekt"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 2)</a></li><li><a href="#ch6" data-sec="c6-room">My room: furniture and opinions</a></li><li><a href="#ch6" data-sec="c6-dativ"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Where is it? The dative</a></li><li><a href="#ch6" data-sec="c6-vocab">Vocabulary</a></li><li><a href="#ch6" data-sec="c6-trainer">Vocabulary trainer</a></li><li><a href="#ch6" data-sec="c6-translate">Translation practice</a></li><li><a href="#ch6" data-sec="c6-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch6" data-sec="c6-memo">Memorize</a></li></ul></li><li><a href="#ch7"><span class="num">7</span><span>Clothes make friends</span><span class="prog"></span></a><ul class="subnav" data-for="ch7" hidden><li><a href="#ch7" data-sec="c7-imp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the imperative (commands and requests)</a></li><li><a href="#ch7" data-sec="c7-suggest">Suggestions and polite requests</a></li><li><a href="#ch7" data-sec="c7-clothes">Clothes and colours</a></li><li><a href="#ch7" data-sec="c7-vocab">Vocabulary</a></li><li><a href="#ch7" data-sec="c7-trainer">Vocabulary trainer</a></li><li><a href="#ch7" data-sec="c7-translate">Translation practice</a></li><li><a href="#ch7" data-sec="c7-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch7" data-sec="c7-memo">Memorize</a></li></ul></li><li><a href="#ch8"><span class="num">8</span><span>Hello Switzerland</span><span class="prog"></span></a><ul class="subnav" data-for="ch8" hidden><li><a href="#ch8" data-sec="c8-swiss">Switzerland in a nutshell</a></li><li><a href="#ch8" data-sec="c8-transport"><span class="fbadge" title="Fast path: cover this">F</span>Transport: mit + dative</a></li><li><a href="#ch8" data-sec="c8-wowohin"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wo? or wohin? (dative or accusative)</a></li><li><a href="#ch8" data-sec="c8-directions">Asking for and giving directions</a></li><li><a href="#ch8" data-sec="c8-more">Thanks, apologies, small words and the future</a></li><li><a href="#ch8" data-sec="c8-vocab">Vocabulary</a></li><li><a href="#ch8" data-sec="c8-trainer">Vocabulary trainer</a></li><li><a href="#ch8" data-sec="c8-translate">Translation practice</a></li><li><a href="#ch8" data-sec="c8-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a></li><li><a href="#ch8" data-sec="c8-memo">Memorize</a></li></ul></li><li><a href="#ch9"><span class="num">9</span><span>A1 exam training</span><span class="prog"></span></a><ul class="subnav" data-for="ch9" hidden><li><a href="#ch9" data-sec="c9-format">The exam at a glance</a></li><li><a href="#ch9" data-sec="c9-dativ">Grammar: mir, dir, ihm… (dative pronouns)</a></li><li><a href="#ch9" data-sec="c9-write">Schreiben: your writing toolkit</a></li><li><a href="#ch9" data-sec="c9-speak">Sprechen: the three tasks</a></li><li><a href="#ch9" data-sec="c9-mock-hoeren">Practice exam: Hören</a></li><li><a href="#ch9" data-sec="c9-mock-lesen">Practice exam: Lesen</a></li><li><a href="#ch9" data-sec="c9-mock-schreiben">Practice exam: Schreiben</a></li><li><a href="#ch9" data-sec="c9-vocab">Vocabulary</a></li><li><a href="#ch9" data-sec="c9-trainer">Vocabulary trainer</a></li><li><a href="#ch9" data-sec="c9-final"><span class="fbadge" title="Fast path: cover this">F</span>Final review: the whole A1 in 20 questions</a></li></ul></li><li class="nav-h">A2 · Lektionen 9–18</li><li><a href="#ch109"><span class="num">9</span><span>Celebrations</span><span class="prog"></span></a><ul class="subnav" data-for="ch109" hidden><li><a href="#ch109" data-sec="a9-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the three cases</a></li><li><a href="#ch109" data-sec="a9-invite"><span class="fbadge" title="Fast path: cover this">F</span>Invitations and congratulations</a></li><li><a href="#ch109" data-sec="a9-pron"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: mir, dir, ihm… and verbs with the dative</a></li><li><a href="#ch109" data-sec="a9-ndekl">Grammar: the n-declension (der Herr → den Herrn)</a></li><li><a href="#ch109" data-sec="a9-adj"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after ein / kein / mein</a></li><li><a href="#ch109" data-sec="a9-fest">Festivals in Germany</a></li><li><a href="#ch109" data-sec="a9-vocab">Vocabulary</a></li><li><a href="#ch109" data-sec="a9-trainer">Vocabulary trainer</a></li><li><a href="#ch109" data-sec="a9-translate">Translation practice</a></li><li><a href="#ch109" data-sec="a9-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch110"><span class="num">10</span><span>Finding a flat</span><span class="prog"></span></a><ul class="subnav" data-for="ch110" hidden><li><a href="#ch110" data-sec="a10-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: wo? and wohin?</a></li><li><a href="#ch110" data-sec="a10-flat"><span class="fbadge" title="Fast path: cover this">F</span>Talking about flats</a></li><li><a href="#ch110" data-sec="a10-comp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparing (größer, am größten)</a></li><li><a href="#ch110" data-sec="a10-poss">Grammar: Is it yours? (meiner, meins, meine)</a></li><li><a href="#ch110" data-sec="a10-wechsel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</a></li><li><a href="#ch110" data-sec="a10-aduso">Connectors: aber, denn, und, sondern, oder (ADUSO)</a></li><li><a href="#ch110" data-sec="a10-vocab">Vocabulary</a></li><li><a href="#ch110" data-sec="a10-trainer">Vocabulary trainer</a></li><li><a href="#ch110" data-sec="a10-translate">Translation practice</a></li><li><a href="#ch110" data-sec="a10-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch111"><span class="num">11</span><span>Living in Cologne</span><span class="prog"></span></a><ul class="subnav" data-for="ch111" hidden><li><a href="#ch111" data-sec="a11-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: where is the verb?</a></li><li><a href="#ch111" data-sec="a11-weil"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: weil and dass</a></li><li><a href="#ch111" data-sec="a11-refl"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: reflexive verbs (sich)</a></li><li><a href="#ch111" data-sec="a11-prep">Grammar: verbs with prepositions (worauf? darauf)</a></li><li><a href="#ch111" data-sec="a11-adj"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after der / die / das and without article</a></li><li><a href="#ch111" data-sec="a11-koeln">Cologne in a nutshell</a></li><li><a href="#ch111" data-sec="a11-vocab">Vocabulary</a></li><li><a href="#ch111" data-sec="a11-trainer">Vocabulary trainer</a></li><li><a href="#ch111" data-sec="a11-translate">Translation practice</a></li><li><a href="#ch111" data-sec="a11-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch112"><span class="num">12</span><span>Money and the bank</span><span class="prog"></span></a><ul class="subnav" data-for="ch112" hidden><li><a href="#ch112" data-sec="a12-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: talking about the past</a></li><li><a href="#ch112" data-sec="a12-bank"><span class="fbadge" title="Fast path: cover this">F</span>At the bank: money verbs</a></li><li><a href="#ch112" data-sec="a12-praet"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Präteritum</a></li><li><a href="#ch112" data-sec="a12-wenn"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn (if) and als (when, once in the past)</a></li><li><a href="#ch112" data-sec="a12-lost">Lost and found (from your lectures)</a></li><li><a href="#ch112" data-sec="a12-vocab">Vocabulary</a></li><li><a href="#ch112" data-sec="a12-trainer">Vocabulary trainer</a></li><li><a href="#ch112" data-sec="a12-translate">Translation practice</a></li><li><a href="#ch112" data-sec="a12-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch113"><span class="num">13</span><span>Health</span><span class="prog"></span></a><ul class="subnav" data-for="ch113" hidden><li><a href="#ch113" data-sec="a13-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: modal verbs and the Nebensatz</a></li><li><a href="#ch113" data-sec="a13-body"><span class="fbadge" title="Fast path: cover this">F</span>What hurts? Saying where it hurts</a></li><li><a href="#ch113" data-sec="a13-doctor"><span class="fbadge" title="Fast path: cover this">F</span>At the doctor&#x27;s</a></li><li><a href="#ch113" data-sec="a13-seit"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: seit(dem) and bis</a></li><li><a href="#ch113" data-sec="a13-modal">Grammar: what modal verbs really mean</a></li><li><a href="#ch113" data-sec="a13-deshalb"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</a></li><li><a href="#ch113" data-sec="a13-zu"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: zu + infinitive (advice)</a></li><li><a href="#ch113" data-sec="a13-healthy">What I do for my health (from your lectures)</a></li><li><a href="#ch113" data-sec="a13-vocab">Vocabulary</a></li><li><a href="#ch113" data-sec="a13-trainer">Vocabulary trainer</a></li><li><a href="#ch113" data-sec="a13-translate">Translation practice</a></li><li><a href="#ch113" data-sec="a13-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch114"><span class="num">14</span><span>Munich, clothes, Oktoberfest</span><span class="prog"></span></a><ul class="subnav" data-for="ch114" hidden><li><a href="#ch114" data-sec="a14-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the article endings</a></li><li><a href="#ch114" data-sec="a14-shop"><span class="fbadge" title="Fast path: cover this">F</span>In the clothes shop</a></li><li><a href="#ch114" data-sec="a14-welch"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: welch- (which?) and dies- (this one)</a></li><li><a href="#ch114" data-sec="a14-jed">Grammar: jeder, alle, viele, wenige, einige</a></li><li><a href="#ch114" data-sec="a14-dim">Diminutives: -chen and -lein</a></li><li><a href="#ch114" data-sec="a14-oktober">Munich and the Oktoberfest (from your lectures)</a></li><li><a href="#ch114" data-sec="a14-vocab">Vocabulary</a></li><li><a href="#ch114" data-sec="a14-trainer">Vocabulary trainer</a></li><li><a href="#ch114" data-sec="a14-translate">Translation practice</a></li><li><a href="#ch114" data-sec="a14-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch115"><span class="num">15</span><span>Vienna, films, festivals</span><span class="prog"></span></a><ul class="subnav" data-for="ch115" hidden><li><a href="#ch115" data-sec="a15-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: directions and prepositions</a></li><li><a href="#ch115" data-sec="a15-ob"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: indirect questions (ob, wo, wann…)</a></li><li><a href="#ch115" data-sec="a15-order">Grammar: time before place</a></li><li><a href="#ch115" data-sec="a15-way"><span class="fbadge" title="Fast path: cover this">F</span>Directions in detail</a></li><li><a href="#ch115" data-sec="a15-vienna">Vienna, festivals and your favourite film</a></li><li><a href="#ch115" data-sec="a15-vocab">Vocabulary</a></li><li><a href="#ch115" data-sec="a15-trainer">Vocabulary trainer</a></li><li><a href="#ch115" data-sec="a15-translate">Translation practice</a></li><li><a href="#ch115" data-sec="a15-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch116"><span class="num">16</span><span>Training or university?</span><span class="prog"></span></a><ul class="subnav" data-for="ch116" hidden><li><a href="#ch116" data-sec="a16-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the Präteritum of haben, sein, modal verbs</a></li><li><a href="#ch116" data-sec="a16-k2"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Konjunktiv II (would, could, should)</a></li><li><a href="#ch116" data-sec="a16-rel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: relative clauses (the man who…)</a></li><li><a href="#ch116" data-sec="a16-gen">Grammar: the genitive (des Vaters)</a></li><li><a href="#ch116" data-sec="a16-school">The German school system and presenting</a></li><li><a href="#ch116" data-sec="a16-vocab">Vocabulary</a></li><li><a href="#ch116" data-sec="a16-trainer">Vocabulary trainer</a></li><li><a href="#ch116" data-sec="a16-translate">Translation practice</a></li><li><a href="#ch116" data-sec="a16-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch117"><span class="num">17</span><span>Applying for jobs</span><span class="prog"></span></a><ul class="subnav" data-for="ch117" hidden><li><a href="#ch117" data-sec="a17-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: werden and the participle</a></li><li><a href="#ch117" data-sec="a17-cv"><span class="fbadge" title="Fast path: cover this">F</span>Describing your education and career</a></li><li><a href="#ch117" data-sec="a17-passiv"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the passive</a></li><li><a href="#ch117" data-sec="a17-vocab">Vocabulary</a></li><li><a href="#ch117" data-sec="a17-trainer">Vocabulary trainer</a></li><li><a href="#ch117" data-sec="a17-translate">Translation practice</a></li><li><a href="#ch117" data-sec="a17-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch118"><span class="num">18</span><span>Holidays</span><span class="prog"></span></a><ul class="subnav" data-for="ch118" hidden><li><a href="#ch118" data-sec="a18-a1"><span class="fbadge" title="Fast path: cover this">F</span>Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</a></li><li><a href="#ch118" data-sec="a18-comp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparisons</a></li><li><a href="#ch118" data-sec="a18-wenn"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn and als for time</a></li><li><a href="#ch118" data-sec="a18-holiday"><span class="fbadge" title="Fast path: cover this">F</span>Describing a holiday</a></li><li><a href="#ch118" data-sec="a18-vocab">Vocabulary</a></li><li><a href="#ch118" data-sec="a18-trainer">Vocabulary trainer</a></li><li><a href="#ch118" data-sec="a18-translate">Translation practice</a></li><li><a href="#ch118" data-sec="a18-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></li></ul></li><li><a href="#ch119"><span class="num">B1</span><span>Ready for B1?</span><span class="prog"></span></a><ul class="subnav" data-for="ch119" hidden><li><a href="#ch119" data-sec="b1-how"><span class="fbadge" title="Fast path: cover this">F</span>How to use this test</a></li><li><a href="#ch119" data-sec="b1-cases"><span class="fbadge" title="Fast path: cover this">F</span>Part 1: cases, articles and adjectives</a></li><li><a href="#ch119" data-sec="b1-verbs"><span class="fbadge" title="Fast path: cover this">F</span>Part 2: verbs and tenses</a></li><li><a href="#ch119" data-sec="b1-sentences"><span class="fbadge" title="Fast path: cover this">F</span>Part 3: sentence structure</a></li><li><a href="#ch119" data-sec="b1-write"><span class="fbadge" title="Fast path: cover this">F</span>Part 4: write and translate</a></li><li><a href="#ch119" data-sec="b1-verbs-list">The irregular verbs (A1 + A2)</a></li><li><a href="#ch119" data-sec="b1-trainer">Verb trainer</a></li><li><a href="#ch119" data-sec="b1-cando">Checklist: I can …</a></li></ul></li><li><a href="#anki"><span class="num">A</span><span>Anki deck</span><span class="prog"></span></a></li></ul></nav>
 <div class="rail-foot">
 <div class="seg theme" role="group" aria-label="Colour theme"><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></div>
 <span>Audio: native German voice, recorded for this book.</span>
@@ -372,8 +378,9 @@ a.ccard:hover { border-color: var(--ink); }
 <p>That is about 2–3 chapters a day, so you can't do every page. Use the <b>fast path</b> below. The rest of each chapter is a bonus for later.</p>
 
 <div class="box rule"><b class="box-t">The fast path for one chapter (about 1 hour)</b>
-<b>A1 chapters:</b> read the sections called <b>"Grammar: …"</b> and do their exercises, then do the <b>Chapter test</b>. Only skim the other sections (restaurant, weather, Switzerland…).<br>
-<b>A2 Lektionen:</b> do only the <b>★ sections</b>, then the <b>Lektion test</b>.<br>
+Look for the green <span class="fbadge">F</span> in front of a section title. <b>F = fast path: read it and do its exercises.</b> No F = just scroll past it quickly (you'll come back to it later).<br>
+You see the F in three places: in the section titles, in the chapter's list of sections at the top, and in the menu.<br>
+The last F of each chapter is the <b>test</b>. No F on the vocabulary lists: Anki does that part.<br>
 <b>Test score this week:</b> 15/20 is enough (18+ comes later, with Anki) → go on. Under 15 → redo the exercises of the grammar point you got wrong (20 min max), then go on anyway.</div>
 
 <div class="box tip"><b class="box-t">Every day</b>
@@ -400,9 +407,9 @@ a.ccard:hover { border-color: var(--ink); }
 <h2>Chapters</h2>
 <h3>A1</h3><div class="cards"><a class="ccard" href="#ch0"><span class="k">Chapter 0</span><b>Start here</b><span class="d">Los geht&#x27;s!</span></a><a class="ccard" href="#ch1"><span class="k">Chapter 1</span><b>Me and the others</b><span class="d">Ich und die anderen</span></a><a class="ccard" href="#ch2"><span class="k">Chapter 2</span><b>People and things</b><span class="d">Menschen und Dinge</span></a><a class="ccard" href="#ch3"><span class="k">Chapter 3</span><b>Student life</b><span class="d">Studentenleben</span></a><a class="ccard" href="#ch4"><span class="k">Chapter 4</span><b>Work meets culture</b><span class="d">Wirtschaft trifft Kultur</span></a><a class="ccard" href="#ch5"><span class="k">Chapter 5</span><b>Games and fun</b><span class="d">Spiel und Spaß</span></a><a class="ccard" href="#ch6"><span class="k">Chapter 6</span><b>Finally a room</b><span class="d">Endlich ein Zimmer</span></a><a class="ccard" href="#ch7"><span class="k">Chapter 7</span><b>Clothes make friends</b><span class="d">Kleider machen Freunde</span></a><a class="ccard" href="#ch8"><span class="k">Chapter 8</span><b>Hello Switzerland</b><span class="d">Grüezi in der Schweiz</span></a><a class="ccard" href="#ch9"><span class="k">Chapter 9</span><b>A1 exam training</b><span class="d">Prüfungstraining</span></a></div><h3>A2 · Lektionen 9–18</h3><div class="cards"><a class="ccard" href="#ch109"><span class="k">Lektion 9</span><b>Celebrations</b><span class="d">Feste und Bräuche</span></a><a class="ccard" href="#ch110"><span class="k">Lektion 10</span><b>Finding a flat</b><span class="d">Wohnen</span></a><a class="ccard" href="#ch111"><span class="k">Lektion 11</span><b>Living in Cologne</b><span class="d">Köln und das Ausland</span></a><a class="ccard" href="#ch112"><span class="k">Lektion 12</span><b>Money and the bank</b><span class="d">Geld, Bank und Fundsachen</span></a><a class="ccard" href="#ch113"><span class="k">Lektion 13</span><b>Health</b><span class="d">Gesundheit</span></a><a class="ccard" href="#ch114"><span class="k">Lektion 14</span><b>Munich, clothes, Oktoberfest</b><span class="d">München und Mode</span></a><a class="ccard" href="#ch115"><span class="k">Lektion 15</span><b>Vienna, films, festivals</b><span class="d">Wien und Kultur</span></a><a class="ccard" href="#ch116"><span class="k">Lektion 16</span><b>Training or university?</b><span class="d">Ausbildung oder Studium?</span></a><a class="ccard" href="#ch117"><span class="k">Lektion 17</span><b>Applying for jobs</b><span class="d">Bewerbung und Beruf</span></a><a class="ccard" href="#ch118"><span class="k">Lektion 18</span><b>Holidays</b><span class="d">Urlaub und Reisen</span></a><a class="ccard" href="#ch119"><span class="k">Ready for B1</span><b>Ready for B1?</b><span class="d">Abschlusstest A2</span></a></div>
 </section>
-</div><div class="view" id="ch0" data-ch="0" data-title="Chapter 0 · Start here" hidden><header class="ch-head"><span class="ch-num">Chapter 0</span><h1>Start here</h1><p class="ch-de"><span>Los geht&#x27;s!</span></p><p class="ch-goal"><b>You will be able to:</b> Understand how German works, read any word aloud correctly, and stop being scared of der / die / das.</p><nav class=ch-toc><a href="#ch0" data-sec="c0-ideas">How German works: 4 big ideas</a><a href="#ch0" data-sec="c0-sounds">Pronunciation: 12 rules</a><a href="#ch0" data-sec="c0-gender">der, die, das: survival rules</a><a href="#ch0" data-sec="c0-class">Classroom German</a><a href="#ch0" data-sec="c0-vocab">Vocabulary trainer</a></nav></header>
+</div><div class="view" id="ch0" data-ch="0" data-title="Chapter 0 · Start here" hidden><header class="ch-head"><span class="ch-num">Chapter 0</span><h1>Start here</h1><p class="ch-de"><span>Los geht&#x27;s!</span></p><p class="ch-goal"><b>You will be able to:</b> Understand how German works, read any word aloud correctly, and stop being scared of der / die / das.</p><nav class=ch-toc><a href="#ch0" data-sec="c0-ideas"><span class="fbadge" title="Fast path: cover this">F</span>How German works: 4 big ideas</a><a href="#ch0" data-sec="c0-sounds">Pronunciation: 12 rules</a><a href="#ch0" data-sec="c0-gender"><span class="fbadge" title="Fast path: cover this">F</span>der, die, das: survival rules</a><a href="#ch0" data-sec="c0-class">Classroom German</a><a href="#ch0" data-sec="c0-vocab">Vocabulary trainer</a></nav></header>
 
-<section class="sec" id="c0-ideas"><h2><span class="sec-n">0.1</span>How German works: 4 big ideas</h2>
+<section class="sec" id="c0-ideas"><h2><span class="sec-n">0.1</span><span class="fbadge" title="Fast path: cover this">F</span>How German works: 4 big ideas</h2>
 <p class="lead">Almost every German grammar rule at A1 comes from one of these four ideas. If you understand them, the rest of the book is just details.</p>
 
 <div class="idea">
@@ -536,7 +543,7 @@ Nominative = the <i>sujet</i>. Accusative = the <i>COD</i> (complément d'objet 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c0-gender"><h2><span class="sec-n">0.3</span>der, die, das: survival rules</h2>
+<section class="sec" id="c0-gender"><h2><span class="sec-n">0.3</span><span class="fbadge" title="Fast path: cover this">F</span>der, die, das: survival rules</h2>
 <p class="lead">You can't guess every gender, but these rules work for a large part of the words you will meet at A1. Learn them once and you will be right much more often.</p>
 
 <div class="rules3">
@@ -629,7 +636,7 @@ The gender in French does not help: <i>la</i> lune → <m>der Mond</m>, <i>le</i
 <div class="trainer" data-ch="0"></div>
 </section>
 
-</div><div class="view" id="ch1" data-ch="1" data-title="Chapter 1 · Me and the others" hidden><header class="ch-head"><span class="ch-num">Chapter 1</span><h1>Me and the others</h1><p class="ch-de"><span>Ich und die anderen</span></p><p class="ch-goal"><b>You will be able to:</b> Greet people, introduce yourself and others, ask for personal details, use numbers and spell your name. Grammar: pronouns, verbs in the present tense, sein and haben, word order, questions.</p><p class="ch-src">Book Lektion 1 · Prof&#x27;s lectures 1–6</p><nav class=ch-toc><a href="#ch1" data-sec="c1-hello">Hello, goodbye, how are you?</a><a href="#ch1" data-sec="c1-verbs">Grammar: I, you, he… and the present tense</a><a href="#ch1" data-sec="c1-order">Grammar: word order and questions</a><a href="#ch1" data-sec="c1-intro">Introducing yourself</a><a href="#ch1" data-sec="c1-countries">Countries, languages, nationalities</a><a href="#ch1" data-sec="c1-numbers">Numbers, phone numbers, age</a><a href="#ch1" data-sec="c1-abc">The alphabet and spelling</a><a href="#ch1" data-sec="c1-nouns">Nouns in class: gender and plural</a><a href="#ch1" data-sec="c1-vocab">Vocabulary</a><a href="#ch1" data-sec="c1-trainer">Vocabulary trainer</a><a href="#ch1" data-sec="c1-translate">Translation practice</a><a href="#ch1" data-sec="c1-test">Chapter test</a><a href="#ch1" data-sec="c1-memo">Memorize: your 12 sentences</a></nav></header>
+</div><div class="view" id="ch1" data-ch="1" data-title="Chapter 1 · Me and the others" hidden><header class="ch-head"><span class="ch-num">Chapter 1</span><h1>Me and the others</h1><p class="ch-de"><span>Ich und die anderen</span></p><p class="ch-goal"><b>You will be able to:</b> Greet people, introduce yourself and others, ask for personal details, use numbers and spell your name. Grammar: pronouns, verbs in the present tense, sein and haben, word order, questions.</p><p class="ch-src">Book Lektion 1 · Prof&#x27;s lectures 1–6</p><nav class=ch-toc><a href="#ch1" data-sec="c1-hello">Hello, goodbye, how are you?</a><a href="#ch1" data-sec="c1-verbs"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: I, you, he… and the present tense</a><a href="#ch1" data-sec="c1-order"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: word order and questions</a><a href="#ch1" data-sec="c1-intro"><span class="fbadge" title="Fast path: cover this">F</span>Introducing yourself</a><a href="#ch1" data-sec="c1-countries">Countries, languages, nationalities</a><a href="#ch1" data-sec="c1-numbers">Numbers, phone numbers, age</a><a href="#ch1" data-sec="c1-abc">The alphabet and spelling</a><a href="#ch1" data-sec="c1-nouns"><span class="fbadge" title="Fast path: cover this">F</span>Nouns in class: gender and plural</a><a href="#ch1" data-sec="c1-vocab">Vocabulary</a><a href="#ch1" data-sec="c1-trainer">Vocabulary trainer</a><a href="#ch1" data-sec="c1-translate">Translation practice</a><a href="#ch1" data-sec="c1-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch1" data-sec="c1-memo">Memorize: your 12 sentences</a></nav></header>
 
 <section class="sec" id="c1-hello"><h2><span class="sec-n">1.1</span>Hello, goodbye, how are you?</h2>
 <div class="two">
@@ -706,7 +713,7 @@ If you are not sure, use <b>Sie</b>. The other person will say <de>Sag doch du!<
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c1-verbs"><h2><span class="sec-n">1.2</span>Grammar: I, you, he… and the present tense</h2>
+<section class="sec" id="c1-verbs"><h2><span class="sec-n">1.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: I, you, he… and the present tense</h2>
 <h3>Personal pronouns</h3>
 <table class="gt pron">
 <tr><th>German</th><th>English</th><th>French</th></tr>
@@ -842,7 +849,7 @@ German has <b>one</b> present tense for both "I live" and "I am living": <de>Ich
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c1-order"><h2><span class="sec-n">1.3</span>Grammar: word order and questions</h2>
+<section class="sec" id="c1-order"><h2><span class="sec-n">1.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: word order and questions</h2>
 <p class="lead">Remember big idea 1: the verb is the 2nd element. Here are the three sentence types you need.</p>
 
 <div class="scroll">
@@ -915,7 +922,7 @@ A yes/no question is like the formal French inversion: <i>Habites-tu à Rabat ?<
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c1-intro"><h2><span class="sec-n">1.4</span>Introducing yourself</h2>
+<section class="sec" id="c1-intro"><h2><span class="sec-n">1.4</span><span class="fbadge" title="Fast path: cover this">F</span>Introducing yourself</h2>
 <p class="lead">This is the most important part of A1. In the exam (Sprechen Teil 1) you introduce yourself, and in daily life you will do it all the time. Learn the questions in both forms.</p>
 
 <div class="scroll">
@@ -1154,7 +1161,7 @@ Useful when spelling: <de>groß</de> = capital, <de>klein</de> = small letter, <
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c1-nouns"><h2><span class="sec-n">1.8</span>Nouns in class: gender and plural</h2>
+<section class="sec" id="c1-nouns"><h2><span class="sec-n">1.8</span><span class="fbadge" title="Fast path: cover this">F</span>Nouns in class: gender and plural</h2>
 <p class="lead">Here is how your classroom looks in German. Remember the colours: <m>der</m>, <f>die</f>, <n>das</n>, <pl>die (plural)</pl>.</p>
 <div class="objects">
 <div><m>der Tisch</m><pl>die Tische</pl><span class="en">table</span></div>
@@ -1270,7 +1277,7 @@ Always learn 3 things together, out loud: <b><m>der Tisch</m>, <pl>die Tische</p
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c1-test"><h2><span class="sec-n">1.12</span>Chapter test</h2>
+<section class="sec" id="c1-test"><h2><span class="sec-n">1.12</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <p class="lead">20 points. Do it without looking back. Aim for 18 or more before you start Chapter 2.</p>
 <div class="ex test" id="c1-test1"><div class="ex-h"><span class="ex-n">Exercise 1.26</span><h4>Chapter 1 test</h4></div>
 <ol class="items">
@@ -1316,9 +1323,9 @@ Always learn 3 things together, out loud: <b><m>der Tisch</m>, <pl>die Tische</p
 </ol>
 </section>
 
-</div><div class="view" id="ch2" data-ch="2" data-title="Chapter 2 · People and things" hidden><header class="ch-head"><span class="ch-num">Chapter 2</span><h1>People and things</h1><p class="ch-de"><span>Menschen und Dinge</span></p><p class="ch-goal"><b>You will be able to:</b> Name things with the right article, use the accusative without fear, talk about your family, order and pay in a restaurant. Grammar: der / ein / kein, nominative and accusative, my / your / his…, haben in the past, und / aber / oder, essen / nehmen / möchten.</p><p class="ch-src">Book Lektion 2 · Prof&#x27;s lectures 7–10</p><nav class=ch-toc><a href="#ch2" data-sec="c2-articles">Grammar: der, ein, kein</a><a href="#ch2" data-sec="c2-akk">Grammar: the accusative, step by step</a><a href="#ch2" data-sec="c2-family">Family and possessives (my, your, his…)</a><a href="#ch2" data-sec="c2-past">Then and now: hatte, und / aber / oder</a><a href="#ch2" data-sec="c2-restaurant">In the restaurant</a><a href="#ch2" data-sec="c2-vocab">Vocabulary</a><a href="#ch2" data-sec="c2-trainer">Vocabulary trainer</a><a href="#ch2" data-sec="c2-translate">Translation practice</a><a href="#ch2" data-sec="c2-test">Chapter test</a><a href="#ch2" data-sec="c2-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch2" data-ch="2" data-title="Chapter 2 · People and things" hidden><header class="ch-head"><span class="ch-num">Chapter 2</span><h1>People and things</h1><p class="ch-de"><span>Menschen und Dinge</span></p><p class="ch-goal"><b>You will be able to:</b> Name things with the right article, use the accusative without fear, talk about your family, order and pay in a restaurant. Grammar: der / ein / kein, nominative and accusative, my / your / his…, haben in the past, und / aber / oder, essen / nehmen / möchten.</p><p class="ch-src">Book Lektion 2 · Prof&#x27;s lectures 7–10</p><nav class=ch-toc><a href="#ch2" data-sec="c2-articles"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: der, ein, kein</a><a href="#ch2" data-sec="c2-akk"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the accusative, step by step</a><a href="#ch2" data-sec="c2-family"><span class="fbadge" title="Fast path: cover this">F</span>Family and possessives (my, your, his…)</a><a href="#ch2" data-sec="c2-past">Then and now: hatte, und / aber / oder</a><a href="#ch2" data-sec="c2-restaurant">In the restaurant</a><a href="#ch2" data-sec="c2-vocab">Vocabulary</a><a href="#ch2" data-sec="c2-trainer">Vocabulary trainer</a><a href="#ch2" data-sec="c2-translate">Translation practice</a><a href="#ch2" data-sec="c2-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch2" data-sec="c2-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c2-articles"><h2><span class="sec-n">2.1</span>Grammar: der, ein, kein</h2>
+<section class="sec" id="c2-articles"><h2><span class="sec-n">2.1</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: der, ein, kein</h2>
 <p class="lead">For every noun you can say "the", "a" or "no". The word changes with the gender.</p>
 <div class="scroll">
 <table class="gt">
@@ -1392,7 +1399,7 @@ Always learn 3 things together, out loud: <b><m>der Tisch</m>, <pl>die Tische</p
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c2-akk"><h2><span class="sec-n">2.2</span>Grammar: the accusative, step by step</h2>
+<section class="sec" id="c2-akk"><h2><span class="sec-n">2.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the accusative, step by step</h2>
 <p class="lead">This is the most important grammar of A1. Read slowly. It's much easier than people say.</p>
 
 <h3>1. Every sentence has a subject</h3>
@@ -1532,7 +1539,7 @@ After <b>sein</b> (to be) both sides are nominative: <de>Das ist ein Computer.</
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c2-family"><h2><span class="sec-n">2.3</span>Family and possessives (my, your, his…)</h2>
+<section class="sec" id="c2-family"><h2><span class="sec-n">2.3</span><span class="fbadge" title="Fast path: cover this">F</span>Family and possessives (my, your, his…)</h2>
 <div class="scroll">
 <table class="gt">
 <tr><th></th><th><m>male</m></th><th><f>female</f></th><th><pl>together</pl></th></tr>
@@ -1772,7 +1779,7 @@ After <b>sein</b> (to be) both sides are nominative: <de>Das ist ein Computer.</
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c2-test"><h2><span class="sec-n">2.9</span>Chapter test</h2>
+<section class="sec" id="c2-test"><h2><span class="sec-n">2.9</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <p class="lead">20 points. Aim for 18+.</p>
 <div class="ex test" id="c2-test1"><div class="ex-h"><span class="ex-n">Exercise 2.21</span><h4>Chapter 2 test</h4></div>
 <ol class="items">
@@ -1815,9 +1822,9 @@ After <b>sein</b> (to be) both sides are nominative: <de>Das ist ein Computer.</
 </ol>
 </section>
 
-</div><div class="view" id="ch3" data-ch="3" data-title="Chapter 3 · Student life" hidden><header class="ch-head"><span class="ch-num">Chapter 3</span><h1>Student life</h1><p class="ch-de"><span>Studentenleben</span></p><p class="ch-goal"><b>You will be able to:</b> Tell the time (official and everyday), make and cancel appointments, shop for food with the right quantities, talk about your weekend and the weather. Grammar: wann / wie viel / wohin, war and hatte, accusative pronouns (mich, dich, ihn…).</p><p class="ch-src">Book Lektion 3 · Prof&#x27;s lectures 11–13</p><nav class=ch-toc><a href="#ch3" data-sec="c3-time">Telling the time</a><a href="#ch3" data-sec="c3-appointments">Appointments: making and cancelling</a><a href="#ch3" data-sec="c3-shopping">At the supermarket</a><a href="#ch3" data-sec="c3-past">Grammar: was and had (war, hatte)</a><a href="#ch3" data-sec="c3-pron">Grammar: me, you, him… (accusative pronouns)</a><a href="#ch3" data-sec="c3-weekend">Weekend and weather</a><a href="#ch3" data-sec="c3-vocab">Vocabulary</a><a href="#ch3" data-sec="c3-trainer">Vocabulary trainer</a><a href="#ch3" data-sec="c3-translate">Translation practice</a><a href="#ch3" data-sec="c3-test">Chapter test</a><a href="#ch3" data-sec="c3-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch3" data-ch="3" data-title="Chapter 3 · Student life" hidden><header class="ch-head"><span class="ch-num">Chapter 3</span><h1>Student life</h1><p class="ch-de"><span>Studentenleben</span></p><p class="ch-goal"><b>You will be able to:</b> Tell the time (official and everyday), make and cancel appointments, shop for food with the right quantities, talk about your weekend and the weather. Grammar: wann / wie viel / wohin, war and hatte, accusative pronouns (mich, dich, ihn…).</p><p class="ch-src">Book Lektion 3 · Prof&#x27;s lectures 11–13</p><nav class=ch-toc><a href="#ch3" data-sec="c3-time"><span class="fbadge" title="Fast path: cover this">F</span>Telling the time</a><a href="#ch3" data-sec="c3-appointments">Appointments: making and cancelling</a><a href="#ch3" data-sec="c3-shopping">At the supermarket</a><a href="#ch3" data-sec="c3-past"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: was and had (war, hatte)</a><a href="#ch3" data-sec="c3-pron"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: me, you, him… (accusative pronouns)</a><a href="#ch3" data-sec="c3-weekend">Weekend and weather</a><a href="#ch3" data-sec="c3-vocab">Vocabulary</a><a href="#ch3" data-sec="c3-trainer">Vocabulary trainer</a><a href="#ch3" data-sec="c3-translate">Translation practice</a><a href="#ch3" data-sec="c3-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch3" data-sec="c3-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c3-time"><h2><span class="sec-n">3.1</span>Telling the time</h2>
+<section class="sec" id="c3-time"><h2><span class="sec-n">3.1</span><span class="fbadge" title="Fast path: cover this">F</span>Telling the time</h2>
 <p class="lead">Germans use two systems. The <b>official</b> one (train stations, TV, appointments) is easy. The <b>everyday</b> one has one big trap: <b>halb</b>.</p>
 <div class="scroll">
 <table class="gt">
@@ -1989,7 +1996,7 @@ Between :20 and :40 people count from <b>halb</b>: 7:25 = <de>fünf vor halb ach
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c3-past"><h2><span class="sec-n">3.4</span>Grammar: was and had (war, hatte)</h2>
+<section class="sec" id="c3-past"><h2><span class="sec-n">3.4</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: was and had (war, hatte)</h2>
 <p>To talk about the past with <b>sein</b> and <b>haben</b>, Germans almost always use these short past forms (Präteritum), not the long Perfekt.</p>
 <div class="two">
 <table class="gt conj big">
@@ -2019,7 +2026,7 @@ Between :20 and :40 people count from <b>halb</b>: 7:25 = <de>fünf vor halb ach
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c3-pron"><h2><span class="sec-n">3.5</span>Grammar: me, you, him… (accusative pronouns)</h2>
+<section class="sec" id="c3-pron"><h2><span class="sec-n">3.5</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: me, you, him… (accusative pronouns)</h2>
 <p class="lead">When a person or thing is the <b>object</b>, the pronoun changes, like English I → me, he → him.</p>
 <div class="two">
 <table class="gt">
@@ -2142,7 +2149,7 @@ Between :20 and :40 people count from <b>halb</b>: 7:25 = <de>fünf vor halb ach
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c3-test"><h2><span class="sec-n">3.10</span>Chapter test</h2>
+<section class="sec" id="c3-test"><h2><span class="sec-n">3.10</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c3-test1"><div class="ex-h"><span class="ex-n">Exercise 3.15</span><h4>Chapter 3 test</h4></div>
 <ol class="items">
 <li>7:30 = <span class="ch" data-a="1"><button type="button">halb sieben</button><button type="button">halb acht</button></span></li>
@@ -2183,9 +2190,9 @@ Between :20 and :40 people count from <b>halb</b>: 7:25 = <de>fünf vor halb ach
 </ol>
 </section>
 
-</div><div class="view" id="ch4" data-ch="4" data-title="Chapter 4 · Work meets culture" hidden><header class="ch-head"><span class="ch-num">Chapter 4</span><h1>Work meets culture</h1><p class="ch-de"><span>Wirtschaft trifft Kultur</span></p><p class="ch-goal"><b>You will be able to:</b> Say what you can, must, may, want and would like to do; give reasons with denn; talk about rules, work and free-time plans; say dates, months, seasons and your birthday.</p><p class="ch-src">Book Lektion 4 · Prof&#x27;s lectures 14–16</p><nav class=ch-toc><a href="#ch4" data-sec="c4-modal">Grammar: modal verbs</a><a href="#ch4" data-sec="c4-denn">Giving reasons: Warum? – …, denn …</a><a href="#ch4" data-sec="c4-dates">Months, seasons, dates, birthdays</a><a href="#ch4" data-sec="c4-vocab">Vocabulary</a><a href="#ch4" data-sec="c4-trainer">Vocabulary trainer</a><a href="#ch4" data-sec="c4-translate">Translation practice</a><a href="#ch4" data-sec="c4-test">Chapter test</a><a href="#ch4" data-sec="c4-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch4" data-ch="4" data-title="Chapter 4 · Work meets culture" hidden><header class="ch-head"><span class="ch-num">Chapter 4</span><h1>Work meets culture</h1><p class="ch-de"><span>Wirtschaft trifft Kultur</span></p><p class="ch-goal"><b>You will be able to:</b> Say what you can, must, may, want and would like to do; give reasons with denn; talk about rules, work and free-time plans; say dates, months, seasons and your birthday.</p><p class="ch-src">Book Lektion 4 · Prof&#x27;s lectures 14–16</p><nav class=ch-toc><a href="#ch4" data-sec="c4-modal"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: modal verbs</a><a href="#ch4" data-sec="c4-denn"><span class="fbadge" title="Fast path: cover this">F</span>Giving reasons: Warum? – …, denn …</a><a href="#ch4" data-sec="c4-dates">Months, seasons, dates, birthdays</a><a href="#ch4" data-sec="c4-vocab">Vocabulary</a><a href="#ch4" data-sec="c4-trainer">Vocabulary trainer</a><a href="#ch4" data-sec="c4-translate">Translation practice</a><a href="#ch4" data-sec="c4-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch4" data-sec="c4-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c4-modal"><h2><span class="sec-n">4.1</span>Grammar: modal verbs</h2>
+<section class="sec" id="c4-modal"><h2><span class="sec-n">4.1</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: modal verbs</h2>
 <p class="lead">Modal verbs say <b>how</b> you do something: can, must, may, want. They are irregular, but all follow the same pattern.</p>
 <div class="scroll">
 <table class="gt conj">
@@ -2282,7 +2289,7 @@ Between :20 and :40 people count from <b>halb</b>: 7:25 = <de>fünf vor halb ach
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c4-denn"><h2><span class="sec-n">4.2</span>Giving reasons: Warum? – …, denn …</h2>
+<section class="sec" id="c4-denn"><h2><span class="sec-n">4.2</span><span class="fbadge" title="Fast path: cover this">F</span>Giving reasons: Warum? – …, denn …</h2>
 <p><b>denn</b> = because. Like und/aber/oder it is in <b>position 0</b>, so the second sentence keeps normal word order. Always put a comma before denn.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -2388,7 +2395,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c4-test"><h2><span class="sec-n">4.7</span>Chapter test</h2>
+<section class="sec" id="c4-test"><h2><span class="sec-n">4.7</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c4-test1"><div class="ex-h"><span class="ex-n">Exercise 4.10</span><h4>Chapter 4 test</h4></div>
 <ol class="items">
 <li>Ich <input class="gap" type="text" data-a="kann" style="width:6ch" aria-label="answer"> gut Englisch sprechen.</li>
@@ -2427,9 +2434,9 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 </ol>
 </section>
 
-</div><div class="view" id="ch5" data-ch="5" data-title="Chapter 5 · Games and fun" hidden><header class="ch-head"><span class="ch-num">Chapter 5</span><h1>Games and fun</h1><p class="ch-de"><span>Spiel und Spaß</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about hobbies and sports, say what you like and prefer, use verbs that change their vowel and separable verbs, and tell what you did with the Perfekt (part 1).</p><p class="ch-src">Book Lektion 5 · Prof&#x27;s lectures 18–20</p><nav class=ch-toc><a href="#ch5" data-sec="c5-vowel">Grammar: verbs that change their vowel</a><a href="#ch5" data-sec="c5-gern">I like it: gern, lieber, nicht gern</a><a href="#ch5" data-sec="c5-sep">Grammar: separable verbs</a><a href="#ch5" data-sec="c5-perfekt">Grammar: the Perfekt (part 1)</a><a href="#ch5" data-sec="c5-vocab">Vocabulary</a><a href="#ch5" data-sec="c5-trainer">Vocabulary trainer</a><a href="#ch5" data-sec="c5-translate">Translation practice</a><a href="#ch5" data-sec="c5-test">Chapter test</a><a href="#ch5" data-sec="c5-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch5" data-ch="5" data-title="Chapter 5 · Games and fun" hidden><header class="ch-head"><span class="ch-num">Chapter 5</span><h1>Games and fun</h1><p class="ch-de"><span>Spiel und Spaß</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about hobbies and sports, say what you like and prefer, use verbs that change their vowel and separable verbs, and tell what you did with the Perfekt (part 1).</p><p class="ch-src">Book Lektion 5 · Prof&#x27;s lectures 18–20</p><nav class=ch-toc><a href="#ch5" data-sec="c5-vowel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: verbs that change their vowel</a><a href="#ch5" data-sec="c5-gern">I like it: gern, lieber, nicht gern</a><a href="#ch5" data-sec="c5-sep"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: separable verbs</a><a href="#ch5" data-sec="c5-perfekt"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 1)</a><a href="#ch5" data-sec="c5-vocab">Vocabulary</a><a href="#ch5" data-sec="c5-trainer">Vocabulary trainer</a><a href="#ch5" data-sec="c5-translate">Translation practice</a><a href="#ch5" data-sec="c5-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch5" data-sec="c5-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c5-vowel"><h2><span class="sec-n">5.1</span>Grammar: verbs that change their vowel</h2>
+<section class="sec" id="c5-vowel"><h2><span class="sec-n">5.1</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: verbs that change their vowel</h2>
 <p class="lead">Some verbs change their vowel, but <b>only with du and er/sie/es</b>. The plural is always normal.</p>
 <div class="scroll">
 <table class="gt conj">
@@ -2516,7 +2523,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 </div>
 </section>
 
-<section class="sec" id="c5-sep"><h2><span class="sec-n">5.3</span>Grammar: separable verbs</h2>
+<section class="sec" id="c5-sep"><h2><span class="sec-n">5.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: separable verbs</h2>
 <p class="lead">Many verbs have a little prefix (an-, auf-, mit-, ein-, fern-, aus-…). In a normal sentence the prefix <b>breaks off and goes to the end</b>.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -2555,7 +2562,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c5-perfekt"><h2><span class="sec-n">5.4</span>Grammar: the Perfekt (part 1)</h2>
+<section class="sec" id="c5-perfekt"><h2><span class="sec-n">5.4</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 1)</h2>
 <p class="lead">To talk about the past in spoken German you use the <b>Perfekt</b>: <b>haben or sein</b> (position 2) + <b>past participle</b> (at the end). It's exactly like the French <i>passé composé</i>.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -2644,7 +2651,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c5-test"><h2><span class="sec-n">5.8</span>Chapter test</h2>
+<section class="sec" id="c5-test"><h2><span class="sec-n">5.8</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c5-test1"><div class="ex-h"><span class="ex-n">Exercise 5.10</span><h4>Chapter 5 test</h4></div>
 <ol class="items">
 <li>Er <input class="gap" type="text" data-a="fährt|faehrt" placeholder="fahren" style="width:8ch" aria-label="answer"> nach Berlin.</li>
@@ -2683,9 +2690,9 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 </ol>
 </section>
 
-</div><div class="view" id="ch6" data-ch="6" data-title="Chapter 6 · Finally a room" hidden><header class="ch-head"><span class="ch-num">Chapter 6</span><h1>Finally a room</h1><p class="ch-de"><span>Endlich ein Zimmer</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about the past with all kinds of verbs (Perfekt part 2), describe your room and furniture, talk about housework, and say where things are (dative after in, auf, unter, neben…).</p><p class="ch-src">Book Lektion 6 · Prof&#x27;s lectures 21–25</p><nav class=ch-toc><a href="#ch6" data-sec="c6-perfekt">Grammar: the Perfekt (part 2)</a><a href="#ch6" data-sec="c6-room">My room: furniture and opinions</a><a href="#ch6" data-sec="c6-dativ">Grammar: Where is it? The dative</a><a href="#ch6" data-sec="c6-vocab">Vocabulary</a><a href="#ch6" data-sec="c6-trainer">Vocabulary trainer</a><a href="#ch6" data-sec="c6-translate">Translation practice</a><a href="#ch6" data-sec="c6-test">Chapter test</a><a href="#ch6" data-sec="c6-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch6" data-ch="6" data-title="Chapter 6 · Finally a room" hidden><header class="ch-head"><span class="ch-num">Chapter 6</span><h1>Finally a room</h1><p class="ch-de"><span>Endlich ein Zimmer</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about the past with all kinds of verbs (Perfekt part 2), describe your room and furniture, talk about housework, and say where things are (dative after in, auf, unter, neben…).</p><p class="ch-src">Book Lektion 6 · Prof&#x27;s lectures 21–25</p><nav class=ch-toc><a href="#ch6" data-sec="c6-perfekt"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 2)</a><a href="#ch6" data-sec="c6-room">My room: furniture and opinions</a><a href="#ch6" data-sec="c6-dativ"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Where is it? The dative</a><a href="#ch6" data-sec="c6-vocab">Vocabulary</a><a href="#ch6" data-sec="c6-trainer">Vocabulary trainer</a><a href="#ch6" data-sec="c6-translate">Translation practice</a><a href="#ch6" data-sec="c6-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch6" data-sec="c6-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c6-perfekt"><h2><span class="sec-n">6.1</span>Grammar: the Perfekt (part 2)</h2>
+<section class="sec" id="c6-perfekt"><h2><span class="sec-n">6.1</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Perfekt (part 2)</h2>
 <p class="lead">In Chapter 5 you learned regular participles (ge…t). Now the other types. Good news: there are only <b>4 patterns</b>.</p>
 <div class="scroll">
 <table class="gt">
@@ -2818,7 +2825,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 <p>Answers: <de>Ja, das mache ich gern.</de> / <de>Nein, ich habe keine Zeit.</de> / <de>Nein, ich muss lernen.</de> · How often? <de>einmal in der Woche</de>, <de>zweimal in der Woche</de>, <de>jeden Tag</de>, <de>jedes Wochenende</de>, <de>jeden Abend</de>.</p>
 </section>
 
-<section class="sec" id="c6-dativ"><h2><span class="sec-n">6.3</span>Grammar: Where is it? The dative</h2>
+<section class="sec" id="c6-dativ"><h2><span class="sec-n">6.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Where is it? The dative</h2>
 <p class="lead">To say <b>where</b> something is (question <b>Wo?</b>), German uses a preposition + the <b>dative</b> case. You now meet the third case. Same idea as before: the article changes.</p>
 <div class="scroll">
 <table class="gt">
@@ -2910,7 +2917,7 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c6-test"><h2><span class="sec-n">6.7</span>Chapter test</h2>
+<section class="sec" id="c6-test"><h2><span class="sec-n">6.7</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c6-test1"><div class="ex-h"><span class="ex-n">Exercise 6.10</span><h4>Chapter 6 test</h4></div>
 <ol class="items">
 <li>essen → <input class="gap" type="text" data-a="gegessen" style="width:10ch" aria-label="answer"></li>
@@ -2950,9 +2957,9 @@ Years: 1999 = <de>neunzehnhundertneunundneunzig</de>, 2004 = <de>zweitausendvier
 </ol>
 </section>
 
-</div><div class="view" id="ch7" data-ch="7" data-title="Chapter 7 · Clothes make friends" hidden><header class="ch-head"><span class="ch-num">Chapter 7</span><h1>Clothes make friends</h1><p class="ch-de"><span>Kleider machen Freunde</span></p><p class="ch-goal"><b>You will be able to:</b> Give instructions and make requests (imperative), make suggestions with doch / mal and &#x27;Sollen wir…?&#x27;, ask politely, talk about clothes, colours, materials and doing the laundry.</p><p class="ch-src">Book Lektion 7 · Prof&#x27;s lectures 26–27</p><nav class=ch-toc><a href="#ch7" data-sec="c7-imp">Grammar: the imperative (commands and requests)</a><a href="#ch7" data-sec="c7-suggest">Suggestions and polite requests</a><a href="#ch7" data-sec="c7-clothes">Clothes and colours</a><a href="#ch7" data-sec="c7-vocab">Vocabulary</a><a href="#ch7" data-sec="c7-trainer">Vocabulary trainer</a><a href="#ch7" data-sec="c7-translate">Translation practice</a><a href="#ch7" data-sec="c7-test">Chapter test</a><a href="#ch7" data-sec="c7-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch7" data-ch="7" data-title="Chapter 7 · Clothes make friends" hidden><header class="ch-head"><span class="ch-num">Chapter 7</span><h1>Clothes make friends</h1><p class="ch-de"><span>Kleider machen Freunde</span></p><p class="ch-goal"><b>You will be able to:</b> Give instructions and make requests (imperative), make suggestions with doch / mal and &#x27;Sollen wir…?&#x27;, ask politely, talk about clothes, colours, materials and doing the laundry.</p><p class="ch-src">Book Lektion 7 · Prof&#x27;s lectures 26–27</p><nav class=ch-toc><a href="#ch7" data-sec="c7-imp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the imperative (commands and requests)</a><a href="#ch7" data-sec="c7-suggest">Suggestions and polite requests</a><a href="#ch7" data-sec="c7-clothes">Clothes and colours</a><a href="#ch7" data-sec="c7-vocab">Vocabulary</a><a href="#ch7" data-sec="c7-trainer">Vocabulary trainer</a><a href="#ch7" data-sec="c7-translate">Translation practice</a><a href="#ch7" data-sec="c7-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch7" data-sec="c7-memo">Memorize</a></nav></header>
 
-<section class="sec" id="c7-imp"><h2><span class="sec-n">7.1</span>Grammar: the imperative (commands and requests)</h2>
+<section class="sec" id="c7-imp"><h2><span class="sec-n">7.1</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the imperative (commands and requests)</h2>
 <p class="lead">There are three forms, one for each kind of "you". You already know the <b>Sie</b> form from your book: <de>Lesen Sie!</de> <de>Hören Sie!</de></p>
 <div class="scroll">
 <table class="gt">
@@ -3135,7 +3142,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c7-test"><h2><span class="sec-n">7.7</span>Chapter test</h2>
+<section class="sec" id="c7-test"><h2><span class="sec-n">7.7</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c7-test1"><div class="ex-h"><span class="ex-n">Exercise 7.9</span><h4>Chapter 7 test</h4></div>
 <ol class="items">
 <li>(du, kommen) <input class="gap" type="text" data-a="Komm" style="width:6ch" aria-label="answer">!</li>
@@ -3174,7 +3181,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 </ol>
 </section>
 
-</div><div class="view" id="ch8" data-ch="8" data-title="Chapter 8 · Hello Switzerland" hidden><header class="ch-head"><span class="ch-num">Chapter 8</span><h1>Hello Switzerland</h1><p class="ch-de"><span>Grüezi in der Schweiz</span></p><p class="ch-goal"><b>You will be able to:</b> Ask for and give directions, talk about transport, use wo? and wohin? correctly, use mit / zu / von / bei with the dative, thank and apologise, and use the present tense for the future.</p><p class="ch-src">Book Lektion 8 · Prof&#x27;s lectures 28–29</p><nav class=ch-toc><a href="#ch8" data-sec="c8-swiss">Switzerland in a nutshell</a><a href="#ch8" data-sec="c8-transport">Transport: mit + dative</a><a href="#ch8" data-sec="c8-wowohin">Grammar: wo? or wohin? (dative or accusative)</a><a href="#ch8" data-sec="c8-directions">Asking for and giving directions</a><a href="#ch8" data-sec="c8-more">Thanks, apologies, small words and the future</a><a href="#ch8" data-sec="c8-vocab">Vocabulary</a><a href="#ch8" data-sec="c8-trainer">Vocabulary trainer</a><a href="#ch8" data-sec="c8-translate">Translation practice</a><a href="#ch8" data-sec="c8-test">Chapter test</a><a href="#ch8" data-sec="c8-memo">Memorize</a></nav></header>
+</div><div class="view" id="ch8" data-ch="8" data-title="Chapter 8 · Hello Switzerland" hidden><header class="ch-head"><span class="ch-num">Chapter 8</span><h1>Hello Switzerland</h1><p class="ch-de"><span>Grüezi in der Schweiz</span></p><p class="ch-goal"><b>You will be able to:</b> Ask for and give directions, talk about transport, use wo? and wohin? correctly, use mit / zu / von / bei with the dative, thank and apologise, and use the present tense for the future.</p><p class="ch-src">Book Lektion 8 · Prof&#x27;s lectures 28–29</p><nav class=ch-toc><a href="#ch8" data-sec="c8-swiss">Switzerland in a nutshell</a><a href="#ch8" data-sec="c8-transport"><span class="fbadge" title="Fast path: cover this">F</span>Transport: mit + dative</a><a href="#ch8" data-sec="c8-wowohin"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wo? or wohin? (dative or accusative)</a><a href="#ch8" data-sec="c8-directions">Asking for and giving directions</a><a href="#ch8" data-sec="c8-more">Thanks, apologies, small words and the future</a><a href="#ch8" data-sec="c8-vocab">Vocabulary</a><a href="#ch8" data-sec="c8-trainer">Vocabulary trainer</a><a href="#ch8" data-sec="c8-translate">Translation practice</a><a href="#ch8" data-sec="c8-test"><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</a><a href="#ch8" data-sec="c8-memo">Memorize</a></nav></header>
 
 <section class="sec" id="c8-swiss"><h2><span class="sec-n">8.1</span>Switzerland in a nutshell</h2>
 <div class="model small"><p><de>Die Schweiz ist ein Land in Mitteleuropa. Sie hat rund 8,8 Millionen Einwohner und 26 Kantone. In der Schweiz spricht man vier Sprachen: Deutsch, Französisch, Italienisch und Rätoromanisch. Die Hauptstadt ist Bern. Die Währung ist der Schweizer Franken. In Bern gibt es viele Sehenswürdigkeiten: die Zytglogge, das Bundeshaus, den Bärenpark und das Münster.</de></p>
@@ -3182,7 +3189,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <p class="note">In Swiss German "hello" is <de>Grüezi!</de> and "thank you" is <de>Merci!</de>. You don't need Swiss German for your exam, but you'll hear it.</p>
 </section>
 
-<section class="sec" id="c8-transport"><h2><span class="sec-n">8.2</span>Transport: mit + dative</h2>
+<section class="sec" id="c8-transport"><h2><span class="sec-n">8.2</span><span class="fbadge" title="Fast path: cover this">F</span>Transport: mit + dative</h2>
 <p>To say how you travel, use <b>mit</b> + dative. Remember the dative endings: <b>dem</b> (der/das), <b>der</b> (die).</p>
 <table class="gt phr">
 <tr><td><m>der</m> Bus / Zug</td><td><de>Ich fahre mit dem Bus.</de> · <de>mit dem Zug</de></td></tr>
@@ -3204,7 +3211,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c8-wowohin"><h2><span class="sec-n">8.3</span>Grammar: wo? or wohin? (dative or accusative)</h2>
+<section class="sec" id="c8-wowohin"><h2><span class="sec-n">8.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wo? or wohin? (dative or accusative)</h2>
 <p class="lead">The 9 prepositions from Chapter 6 (<b>in, an, auf, unter, über, vor, hinter, neben, zwischen</b>) can take two cases. The question decides:</p>
 <div class="scroll">
 <table class="gt">
@@ -3353,7 +3360,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="c8-test"><h2><span class="sec-n">8.9</span>Chapter test</h2>
+<section class="sec" id="c8-test"><h2><span class="sec-n">8.9</span><span class="fbadge" title="Fast path: cover this">F</span>Chapter test</h2>
 <div class="ex test" id="c8-test1"><div class="ex-h"><span class="ex-n">Exercise 8.8</span><h4>Chapter 8 test</h4></div>
 <ol class="items">
 <li>Ich fahre mit <input class="gap" type="text" data-a="dem" style="width:5ch" aria-label="answer"> Bus.</li>
@@ -3392,7 +3399,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 </ol>
 </section>
 
-</div><div class="view" id="ch9" data-ch="9" data-title="Chapter 9 · A1 exam training" hidden><header class="ch-head"><span class="ch-num">Chapter 9</span><h1>A1 exam training</h1><p class="ch-de"><span>Prüfungstraining Start Deutsch 1</span></p><p class="ch-goal"><b>You will be able to:</b> Know exactly how the A1 exam works, use mir / dir / ihm for requests, write the exam emails, prepare the three speaking tasks, and pass a full practice exam.</p><p class="ch-src">Your teacher&#x27;s Testvorbereitung A1 · Goethe-Zertifikat A1: Start Deutsch 1</p><nav class=ch-toc><a href="#ch9" data-sec="c9-format">The exam at a glance</a><a href="#ch9" data-sec="c9-dativ">Grammar: mir, dir, ihm… (dative pronouns)</a><a href="#ch9" data-sec="c9-write">Schreiben: your writing toolkit</a><a href="#ch9" data-sec="c9-speak">Sprechen: the three tasks</a><a href="#ch9" data-sec="c9-mock-hoeren">Practice exam: Hören</a><a href="#ch9" data-sec="c9-mock-lesen">Practice exam: Lesen</a><a href="#ch9" data-sec="c9-mock-schreiben">Practice exam: Schreiben</a><a href="#ch9" data-sec="c9-vocab">Vocabulary</a><a href="#ch9" data-sec="c9-trainer">Vocabulary trainer</a><a href="#ch9" data-sec="c9-final">Final review: the whole A1 in 20 questions</a></nav></header>
+</div><div class="view" id="ch9" data-ch="9" data-title="Chapter 9 · A1 exam training" hidden><header class="ch-head"><span class="ch-num">Chapter 9</span><h1>A1 exam training</h1><p class="ch-de"><span>Prüfungstraining Start Deutsch 1</span></p><p class="ch-goal"><b>You will be able to:</b> Know exactly how the A1 exam works, use mir / dir / ihm for requests, write the exam emails, prepare the three speaking tasks, and pass a full practice exam.</p><p class="ch-src">Your teacher&#x27;s Testvorbereitung A1 · Goethe-Zertifikat A1: Start Deutsch 1</p><nav class=ch-toc><a href="#ch9" data-sec="c9-format">The exam at a glance</a><a href="#ch9" data-sec="c9-dativ">Grammar: mir, dir, ihm… (dative pronouns)</a><a href="#ch9" data-sec="c9-write">Schreiben: your writing toolkit</a><a href="#ch9" data-sec="c9-speak">Sprechen: the three tasks</a><a href="#ch9" data-sec="c9-mock-hoeren">Practice exam: Hören</a><a href="#ch9" data-sec="c9-mock-lesen">Practice exam: Lesen</a><a href="#ch9" data-sec="c9-mock-schreiben">Practice exam: Schreiben</a><a href="#ch9" data-sec="c9-vocab">Vocabulary</a><a href="#ch9" data-sec="c9-trainer">Vocabulary trainer</a><a href="#ch9" data-sec="c9-final"><span class="fbadge" title="Fast path: cover this">F</span>Final review: the whole A1 in 20 questions</a></nav></header>
 
 <section class="sec" id="c9-format"><h2><span class="sec-n">9.1</span>The exam at a glance</h2>
 <p class="lead">The Goethe-Zertifikat A1 (<b>Start Deutsch 1</b>) has four parts. You pass with <b>60 of 100 points</b>. With this book you should aim for 85+.</p>
@@ -3624,7 +3631,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="trainer" data-ch="9"></div>
 </section>
 
-<section class="sec" id="c9-final"><h2><span class="sec-n">9.10</span>Final review: the whole A1 in 20 questions</h2>
+<section class="sec" id="c9-final"><h2><span class="sec-n">9.10</span><span class="fbadge" title="Fast path: cover this">F</span>Final review: the whole A1 in 20 questions</h2>
 <div class="ex test" id="c9-test1"><div class="ex-h"><span class="ex-n">Exercise 9.14</span><h4>A1 final test</h4></div>
 <ol class="items">
 <li>Wie <input class="gap" type="text" data-a="heißt|heisst" style="width:8ch" aria-label="answer"> du?</li>
@@ -3651,9 +3658,9 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch109" data-ch="109" data-title="Lektion 9 · Celebrations" hidden><header class="ch-head"><span class="ch-num">Lektion 9 · A2</span><h1>Celebrations</h1><p class="ch-de"><span>Feste und Bräuche</span></p><p class="ch-goal"><b>You will be able to:</b> Accept and decline invitations, congratulate people, talk about festivals. Grammar: the dative (mir, dir, ihm… and dem, der, den), the order of two objects, the n-declension, adjective endings after ein / kein / mein.</p><p class="ch-src">Book Lektion 9 · Prof&#x27;s A2 lectures 1–4</p><nav class=ch-toc><a href="#ch109" data-sec="a9-a1">★ A1 reminder: the three cases</a><a href="#ch109" data-sec="a9-invite">★ Invitations and congratulations</a><a href="#ch109" data-sec="a9-pron">★ Grammar: mir, dir, ihm… and verbs with the dative</a><a href="#ch109" data-sec="a9-ndekl">Grammar: the n-declension (der Herr → den Herrn)</a><a href="#ch109" data-sec="a9-adj">★ Grammar: adjective endings after ein / kein / mein</a><a href="#ch109" data-sec="a9-fest">Festivals in Germany</a><a href="#ch109" data-sec="a9-vocab">Vocabulary</a><a href="#ch109" data-sec="a9-trainer">Vocabulary trainer</a><a href="#ch109" data-sec="a9-translate">Translation practice</a><a href="#ch109" data-sec="a9-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch109" data-ch="109" data-title="Lektion 9 · Celebrations" hidden><header class="ch-head"><span class="ch-num">Lektion 9 · A2</span><h1>Celebrations</h1><p class="ch-de"><span>Feste und Bräuche</span></p><p class="ch-goal"><b>You will be able to:</b> Accept and decline invitations, congratulate people, talk about festivals. Grammar: the dative (mir, dir, ihm… and dem, der, den), the order of two objects, the n-declension, adjective endings after ein / kein / mein.</p><p class="ch-src">Book Lektion 9 · Prof&#x27;s A2 lectures 1–4</p><nav class=ch-toc><a href="#ch109" data-sec="a9-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the three cases</a><a href="#ch109" data-sec="a9-invite"><span class="fbadge" title="Fast path: cover this">F</span>Invitations and congratulations</a><a href="#ch109" data-sec="a9-pron"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: mir, dir, ihm… and verbs with the dative</a><a href="#ch109" data-sec="a9-ndekl">Grammar: the n-declension (der Herr → den Herrn)</a><a href="#ch109" data-sec="a9-adj"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after ein / kein / mein</a><a href="#ch109" data-sec="a9-fest">Festivals in Germany</a><a href="#ch109" data-sec="a9-vocab">Vocabulary</a><a href="#ch109" data-sec="a9-trainer">Vocabulary trainer</a><a href="#ch109" data-sec="a9-translate">Translation practice</a><a href="#ch109" data-sec="a9-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a9-a1"><h2><span class="sec-n">9.1</span>★ A1 reminder: the three cases</h2>
+<section class="sec" id="a9-a1"><h2><span class="sec-n">9.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the three cases</h2>
 <p class="lead">Almost all the grammar of this Lektion is about the <b>dative</b>. So first, 2 minutes on the three cases (from A1, Chapters 2 and 6).</p>
 <div class="scroll">
 <table class="gt">
@@ -3676,7 +3683,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="box fr"><b class="box-t">French bridge</b>Dative = COI (<i>à qui ?</i>): <i>Je donne un livre <u>à mon frère</u></i> = <de>Ich gebe <u>meinem Bruder</u> ein Buch.</de></div>
 </section>
 
-<section class="sec" id="a9-invite"><h2><span class="sec-n">9.2</span>★ Invitations and congratulations</h2>
+<section class="sec" id="a9-invite"><h2><span class="sec-n">9.2</span><span class="fbadge" title="Fast path: cover this">F</span>Invitations and congratulations</h2>
 <h3>Saying yes or no</h3>
 <div class="two">
 <div><h4>Yes (zusagen)</h4>
@@ -3739,7 +3746,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a9-pron"><h2><span class="sec-n">9.3</span>★ Grammar: mir, dir, ihm… and verbs with the dative</h2>
+<section class="sec" id="a9-pron"><h2><span class="sec-n">9.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: mir, dir, ihm… and verbs with the dative</h2>
 <div class="scroll">
 <table class="gt">
 <tr><th>Nominative</th><th>Accusative</th><th>Dative</th><th>English</th></tr>
@@ -3848,7 +3855,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a9-adj"><h2><span class="sec-n">9.5</span>★ Grammar: adjective endings after ein / kein / mein</h2>
+<section class="sec" id="a9-adj"><h2><span class="sec-n">9.5</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after ein / kein / mein</h2>
 <p class="lead">When an adjective stands <b>before</b> a noun, it gets an ending. This is the big new topic of A2. Don't panic: there is a logic.</p>
 <div class="box rule"><b class="box-t">The logic in one sentence</b>The gender must be visible <b>once</b>. If the little word (ein, kein, mein) doesn't show it, the <b>adjective</b> shows it: ein neu<b>er</b> Trend (-er = der), ein festlich<b>es</b> Kleid (-es = das). Everywhere else the adjective just takes <b>-e</b> or <b>-en</b>.</div>
 <div class="scroll">
@@ -3965,7 +3972,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a9-test"><h2><span class="sec-n">9.10</span>Lektion test</h2>
+<section class="sec" id="a9-test"><h2><span class="sec-n">9.10</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a9-test1"><div class="ex-h"><span class="ex-n">Exercise 9.14</span><h4>Lektion 9 test</h4></div>
 <ol class="items">
 <li>Alles Gute <input class="gap" type="text" data-a="zur" style="width:5ch" aria-label="answer"> Hochzeit!</li>
@@ -3992,9 +3999,9 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch110" data-ch="110" data-title="Lektion 10 · Finding a flat" hidden><header class="ch-head"><span class="ch-num">Lektion 10 · A2</span><h1>Finding a flat</h1><p class="ch-de"><span>Wohnen</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about flats and their location, compare them, understand house rules, say whose something is, and say where things are and where you put them. Grammar: comparative and superlative, possessive pronouns (meiner, meins…), wo? / wohin? with stellen / stehen, legen / liegen…, aber / denn / und / sondern / oder.</p><p class="ch-src">Book Lektion 10 · Prof&#x27;s A2 lectures 5–8</p><nav class=ch-toc><a href="#ch110" data-sec="a10-a1">★ A1 reminder: wo? and wohin?</a><a href="#ch110" data-sec="a10-flat">★ Talking about flats</a><a href="#ch110" data-sec="a10-comp">★ Grammar: comparing (größer, am größten)</a><a href="#ch110" data-sec="a10-poss">Grammar: Is it yours? (meiner, meins, meine)</a><a href="#ch110" data-sec="a10-wechsel">★ Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</a><a href="#ch110" data-sec="a10-aduso">Connectors: aber, denn, und, sondern, oder (ADUSO)</a><a href="#ch110" data-sec="a10-vocab">Vocabulary</a><a href="#ch110" data-sec="a10-trainer">Vocabulary trainer</a><a href="#ch110" data-sec="a10-translate">Translation practice</a><a href="#ch110" data-sec="a10-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch110" data-ch="110" data-title="Lektion 10 · Finding a flat" hidden><header class="ch-head"><span class="ch-num">Lektion 10 · A2</span><h1>Finding a flat</h1><p class="ch-de"><span>Wohnen</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about flats and their location, compare them, understand house rules, say whose something is, and say where things are and where you put them. Grammar: comparative and superlative, possessive pronouns (meiner, meins…), wo? / wohin? with stellen / stehen, legen / liegen…, aber / denn / und / sondern / oder.</p><p class="ch-src">Book Lektion 10 · Prof&#x27;s A2 lectures 5–8</p><nav class=ch-toc><a href="#ch110" data-sec="a10-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: wo? and wohin?</a><a href="#ch110" data-sec="a10-flat"><span class="fbadge" title="Fast path: cover this">F</span>Talking about flats</a><a href="#ch110" data-sec="a10-comp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparing (größer, am größten)</a><a href="#ch110" data-sec="a10-poss">Grammar: Is it yours? (meiner, meins, meine)</a><a href="#ch110" data-sec="a10-wechsel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</a><a href="#ch110" data-sec="a10-aduso">Connectors: aber, denn, und, sondern, oder (ADUSO)</a><a href="#ch110" data-sec="a10-vocab">Vocabulary</a><a href="#ch110" data-sec="a10-trainer">Vocabulary trainer</a><a href="#ch110" data-sec="a10-translate">Translation practice</a><a href="#ch110" data-sec="a10-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a10-a1"><h2><span class="sec-n">10.1</span>★ A1 reminder: wo? and wohin?</h2>
+<section class="sec" id="a10-a1"><h2><span class="sec-n">10.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: wo? and wohin?</h2>
 <p class="lead">In A1 (Chapters 6 and 8) you learned 9 prepositions: <b>an, auf, hinter, in, neben, über, unter, vor, zwischen</b>. They take two different cases:</p>
 <div class="scroll">
 <table class="gt">
@@ -4007,7 +4014,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="box mem"><b class="box-t">Remember</b><b>Wo</b> → staying → <b>D</b>ative. <b>Wohin</b> → movement → <b>A</b>ccusative. In this Lektion you'll learn the verbs that go with each.</div>
 </section>
 
-<section class="sec" id="a10-flat"><h2><span class="sec-n">10.2</span>★ Talking about flats</h2>
+<section class="sec" id="a10-flat"><h2><span class="sec-n">10.2</span><span class="fbadge" title="Fast path: cover this">F</span>Talking about flats</h2>
 <h3>What matters to you?</h3>
 <p><de>Was ist für dich beim Wohnen wichtig?</de> – <de>Für mich sind eine zentrale Lage und eine günstige Miete sehr wichtig. Relevant sind außerdem gute Verkehrsverbindungen und Natur in der Nähe.</de></p>
 <p class="note">Useful: <de>eine zentrale Lage</de> · <de>gute Einkaufsmöglichkeiten</de> · <de>gute Verkehrsverbindungen</de> · <de>Natur in der Nähe</de> · <de>eine günstige Miete</de> · <de>ein schöner Ausblick</de> · <de>ein ruhiges Viertel</de> · <de>nette Nachbarn</de> · <de>günstige Nebenkosten</de> · <de>in der Nähe von der Arbeit / der Uni</de> · <de>außerhalb der Stadt</de></p>
@@ -4032,7 +4039,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a10-comp"><h2><span class="sec-n">10.3</span>★ Grammar: comparing (größer, am größten)</h2>
+<section class="sec" id="a10-comp"><h2><span class="sec-n">10.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparing (größer, am größten)</h2>
 <div class="scroll">
 <table class="gt">
 <tr><th>Basic</th><th>Comparative (+ als)</th><th>Superlative</th></tr>
@@ -4127,7 +4134,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a10-wechsel"><h2><span class="sec-n">10.5</span>★ Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</h2>
+<section class="sec" id="a10-wechsel"><h2><span class="sec-n">10.5</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: stellen / stehen, legen / liegen, hängen, setzen / sitzen</h2>
 <p class="lead">German has pairs of verbs: one for the <b>action</b> (you put something somewhere: Wohin? + accusative) and one for the <b>result</b> (it is there: Wo? + dative).</p>
 <div class="scroll">
 <table class="gt">
@@ -4227,7 +4234,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a10-test"><h2><span class="sec-n">10.10</span>Lektion test</h2>
+<section class="sec" id="a10-test"><h2><span class="sec-n">10.10</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a10-test1"><div class="ex-h"><span class="ex-n">Exercise 10.11</span><h4>Lektion 10 test</h4></div>
 <ol class="items">
 <li>groß → <input class="gap" type="text" data-a="größer|groesser" style="width:10ch" aria-label="answer"> → am <input class="gap" type="text" data-a="größten|groessten" style="width:11ch" aria-label="answer"> <span class="en">(1 point each)</span></li>
@@ -4253,9 +4260,9 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch111" data-ch="111" data-title="Lektion 11 · Living in Cologne" hidden><header class="ch-head"><span class="ch-num">Lektion 11 · A2</span><h1>Living in Cologne</h1><p class="ch-de"><span>Köln und das Ausland</span></p><p class="ch-goal"><b>You will be able to:</b> Give your opinion and reasons, talk about living and studying abroad, talk about yourself with reflexive verbs. Grammar: weil and dass (verb at the end), um … zu, reflexive verbs, verbs with prepositions (worauf? darauf), adjective endings after der / die / das and without article.</p><p class="ch-src">Book Lektion 11 · Prof&#x27;s A2 lectures 11–14</p><nav class=ch-toc><a href="#ch111" data-sec="a11-a1">★ A1 reminder: where is the verb?</a><a href="#ch111" data-sec="a11-weil">★ Grammar: weil and dass</a><a href="#ch111" data-sec="a11-refl">★ Grammar: reflexive verbs (sich)</a><a href="#ch111" data-sec="a11-prep">Grammar: verbs with prepositions (worauf? darauf)</a><a href="#ch111" data-sec="a11-adj">★ Grammar: adjective endings after der / die / das and without article</a><a href="#ch111" data-sec="a11-koeln">Cologne in a nutshell</a><a href="#ch111" data-sec="a11-vocab">Vocabulary</a><a href="#ch111" data-sec="a11-trainer">Vocabulary trainer</a><a href="#ch111" data-sec="a11-translate">Translation practice</a><a href="#ch111" data-sec="a11-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch111" data-ch="111" data-title="Lektion 11 · Living in Cologne" hidden><header class="ch-head"><span class="ch-num">Lektion 11 · A2</span><h1>Living in Cologne</h1><p class="ch-de"><span>Köln und das Ausland</span></p><p class="ch-goal"><b>You will be able to:</b> Give your opinion and reasons, talk about living and studying abroad, talk about yourself with reflexive verbs. Grammar: weil and dass (verb at the end), um … zu, reflexive verbs, verbs with prepositions (worauf? darauf), adjective endings after der / die / das and without article.</p><p class="ch-src">Book Lektion 11 · Prof&#x27;s A2 lectures 11–14</p><nav class=ch-toc><a href="#ch111" data-sec="a11-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: where is the verb?</a><a href="#ch111" data-sec="a11-weil"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: weil and dass</a><a href="#ch111" data-sec="a11-refl"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: reflexive verbs (sich)</a><a href="#ch111" data-sec="a11-prep">Grammar: verbs with prepositions (worauf? darauf)</a><a href="#ch111" data-sec="a11-adj"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after der / die / das and without article</a><a href="#ch111" data-sec="a11-koeln">Cologne in a nutshell</a><a href="#ch111" data-sec="a11-vocab">Vocabulary</a><a href="#ch111" data-sec="a11-trainer">Vocabulary trainer</a><a href="#ch111" data-sec="a11-translate">Translation practice</a><a href="#ch111" data-sec="a11-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a11-a1"><h2><span class="sec-n">11.1</span>★ A1 reminder: where is the verb?</h2>
+<section class="sec" id="a11-a1"><h2><span class="sec-n">11.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: where is the verb?</h2>
 <p class="lead">In A1 you learned: in a normal sentence the verb is in <b>position 2</b>. Now comes the big A2 rule: in a <b>subordinate clause</b> (Nebensatz) the verb goes to the <b>end</b>.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -4268,7 +4275,7 @@ Stem ends in <b>-t, -d, -n, -ig</b> → add <b>-e</b> (your prof's rule "t d n i
 <div class="box mem"><b class="box-t">Memory image</b>Words like <b>weil, dass, wenn, als, ob</b> are like a magnet at the end of the clause: they pull the conjugated verb to the very end. Before them there's always a <b>comma</b>.</div>
 </section>
 
-<section class="sec" id="a11-weil"><h2><span class="sec-n">11.2</span>★ Grammar: weil and dass</h2>
+<section class="sec" id="a11-weil"><h2><span class="sec-n">11.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: weil and dass</h2>
 <h3>weil = because (verb at the end)</h3>
 <div class="scroll">
 <table class="gt pos">
@@ -4329,7 +4336,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a11-refl"><h2><span class="sec-n">11.3</span>★ Grammar: reflexive verbs (sich)</h2>
+<section class="sec" id="a11-refl"><h2><span class="sec-n">11.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: reflexive verbs (sich)</h2>
 <p class="lead">A reflexive verb is a verb where the action comes back to the subject: <i>I wash <b>myself</b></i>. In the dictionary they have <b>sich</b>: <de>sich erholen</de> (to relax).</p>
 <div class="two">
 <table class="gt conj">
@@ -4428,7 +4435,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a11-adj"><h2><span class="sec-n">11.5</span>★ Grammar: adjective endings after der / die / das and without article</h2>
+<section class="sec" id="a11-adj"><h2><span class="sec-n">11.5</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: adjective endings after der / die / das and without article</h2>
 <p class="lead">In Lektion 9 you learned the endings after <b>ein</b>. After <b>der / die / das</b> it's even easier, because the article already shows the gender.</p>
 <h3>After der / die / das: only -e or -en</h3>
 <div class="scroll">
@@ -4505,7 +4512,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a11-test"><h2><span class="sec-n">11.10</span>Lektion test</h2>
+<section class="sec" id="a11-test"><h2><span class="sec-n">11.10</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a11-test1"><div class="ex-h"><span class="ex-n">Exercise 11.11</span><h4>Lektion 11 test</h4></div>
 <ol class="items">
 <li>Ich bleibe zu Hause, weil ich krank <span class="ch" data-a="0"><button type="button">bin</button><button type="button">ist</button><button type="button">sein</button></span>.</li>
@@ -4532,9 +4539,9 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch112" data-ch="112" data-title="Lektion 12 · Money and the bank" hidden><header class="ch-head"><span class="ch-num">Lektion 12 · A2</span><h1>Money and the bank</h1><p class="ch-de"><span>Geld, Bank und Fundsachen</span></p><p class="ch-goal"><b>You will be able to:</b> Deal with a bank, talk about money, report a lost or stolen item, tell a story in the past. Grammar: the Präteritum (simple past), conditions with wenn, past moments with als.</p><p class="ch-src">Book Lektion 12 · Prof&#x27;s A2 lectures 15–17</p><nav class=ch-toc><a href="#ch112" data-sec="a12-a1">★ A1 reminder: talking about the past</a><a href="#ch112" data-sec="a12-bank">★ At the bank: money verbs</a><a href="#ch112" data-sec="a12-praet">★ Grammar: the Präteritum</a><a href="#ch112" data-sec="a12-wenn">★ Grammar: wenn (if) and als (when, once in the past)</a><a href="#ch112" data-sec="a12-lost">Lost and found (from your lectures)</a><a href="#ch112" data-sec="a12-vocab">Vocabulary</a><a href="#ch112" data-sec="a12-trainer">Vocabulary trainer</a><a href="#ch112" data-sec="a12-translate">Translation practice</a><a href="#ch112" data-sec="a12-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch112" data-ch="112" data-title="Lektion 12 · Money and the bank" hidden><header class="ch-head"><span class="ch-num">Lektion 12 · A2</span><h1>Money and the bank</h1><p class="ch-de"><span>Geld, Bank und Fundsachen</span></p><p class="ch-goal"><b>You will be able to:</b> Deal with a bank, talk about money, report a lost or stolen item, tell a story in the past. Grammar: the Präteritum (simple past), conditions with wenn, past moments with als.</p><p class="ch-src">Book Lektion 12 · Prof&#x27;s A2 lectures 15–17</p><nav class=ch-toc><a href="#ch112" data-sec="a12-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: talking about the past</a><a href="#ch112" data-sec="a12-bank"><span class="fbadge" title="Fast path: cover this">F</span>At the bank: money verbs</a><a href="#ch112" data-sec="a12-praet"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Präteritum</a><a href="#ch112" data-sec="a12-wenn"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn (if) and als (when, once in the past)</a><a href="#ch112" data-sec="a12-lost">Lost and found (from your lectures)</a><a href="#ch112" data-sec="a12-vocab">Vocabulary</a><a href="#ch112" data-sec="a12-trainer">Vocabulary trainer</a><a href="#ch112" data-sec="a12-translate">Translation practice</a><a href="#ch112" data-sec="a12-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a12-a1"><h2><span class="sec-n">12.1</span>★ A1 reminder: talking about the past</h2>
+<section class="sec" id="a12-a1"><h2><span class="sec-n">12.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: talking about the past</h2>
 <p class="lead">In A1 you learned two ways to talk about the past (Chapters 3, 5, 6):</p>
 <table class="gt phr">
 <tr><td><b>Perfekt</b> (spoken German)</td><td>haben / sein + participle: <de>Ich habe Geld überwiesen.</de> · <de>Ich bin zur Bank gegangen.</de></td></tr>
@@ -4544,7 +4551,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="box fr"><b class="box-t">French bridge</b>Perfekt ≈ <i>passé composé</i> (spoken), Präteritum ≈ <i>passé simple / imparfait</i> (written stories). <i>Il était une fois…</i> = <de>Es war einmal…</de></div>
 </section>
 
-<section class="sec" id="a12-bank"><h2><span class="sec-n">12.2</span>★ At the bank: money verbs</h2>
+<section class="sec" id="a12-bank"><h2><span class="sec-n">12.2</span><span class="fbadge" title="Fast path: cover this">F</span>At the bank: money verbs</h2>
 <table class="gt phr">
 <tr><td><de>ein Konto eröffnen</de></td><td>open an account</td><td><de>Ich habe ein Konto eröffnet.</de></td></tr>
 <tr><td><de>Geld verdienen</de></td><td>earn money</td><td><de>Ich habe viel Geld verdient.</de></td></tr>
@@ -4574,7 +4581,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a12-praet"><h2><span class="sec-n">12.3</span>★ Grammar: the Präteritum</h2>
+<section class="sec" id="a12-praet"><h2><span class="sec-n">12.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the Präteritum</h2>
 <h3>1. Regular verbs: stem + te + ending</h3>
 <div class="two">
 <table class="gt conj">
@@ -4649,7 +4656,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a12-wenn"><h2><span class="sec-n">12.4</span>★ Grammar: wenn (if) and als (when, once in the past)</h2>
+<section class="sec" id="a12-wenn"><h2><span class="sec-n">12.4</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn (if) and als (when, once in the past)</h2>
 <h3>wenn = if / whenever</h3>
 <p><b>wenn</b> is like weil: it sends the verb to the <b>end</b>. It's used for conditions and for repeated events.</p>
 <div class="scroll">
@@ -4749,7 +4756,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a12-test"><h2><span class="sec-n">12.9</span>Lektion test</h2>
+<section class="sec" id="a12-test"><h2><span class="sec-n">12.9</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a12-test1"><div class="ex-h"><span class="ex-n">Exercise 12.9</span><h4>Lektion 12 test</h4></div>
 <ol class="items">
 <li>Ich möchte ein Konto <input class="gap" type="text" data-a="eröffnen|eroeffnen" style="width:11ch" aria-label="answer">.</li>
@@ -4776,9 +4783,9 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch113" data-ch="113" data-title="Lektion 13 · Health" hidden><header class="ch-head"><span class="ch-num">Lektion 13 · A2</span><h1>Health</h1><p class="ch-de"><span>Gesundheit</span></p><p class="ch-goal"><b>You will be able to:</b> Name parts of the body and say what hurts, make a doctor&#x27;s appointment, understand the doctor and a package leaflet, give health advice. Grammar: seit(dem) and bis, what modal verbs really mean, deshalb / deswegen / darum / daher, zu + infinitive.</p><p class="ch-src">Book Lektion 13 · Prof&#x27;s A2 lectures 19–21</p><nav class=ch-toc><a href="#ch113" data-sec="a13-a1">★ A1 reminder: modal verbs and the Nebensatz</a><a href="#ch113" data-sec="a13-body">★ What hurts? Saying where it hurts</a><a href="#ch113" data-sec="a13-doctor">★ At the doctor&#x27;s</a><a href="#ch113" data-sec="a13-seit">★ Grammar: seit(dem) and bis</a><a href="#ch113" data-sec="a13-modal">Grammar: what modal verbs really mean</a><a href="#ch113" data-sec="a13-deshalb">★ Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</a><a href="#ch113" data-sec="a13-zu">★ Grammar: zu + infinitive (advice)</a><a href="#ch113" data-sec="a13-healthy">What I do for my health (from your lectures)</a><a href="#ch113" data-sec="a13-vocab">Vocabulary</a><a href="#ch113" data-sec="a13-trainer">Vocabulary trainer</a><a href="#ch113" data-sec="a13-translate">Translation practice</a><a href="#ch113" data-sec="a13-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch113" data-ch="113" data-title="Lektion 13 · Health" hidden><header class="ch-head"><span class="ch-num">Lektion 13 · A2</span><h1>Health</h1><p class="ch-de"><span>Gesundheit</span></p><p class="ch-goal"><b>You will be able to:</b> Name parts of the body and say what hurts, make a doctor&#x27;s appointment, understand the doctor and a package leaflet, give health advice. Grammar: seit(dem) and bis, what modal verbs really mean, deshalb / deswegen / darum / daher, zu + infinitive.</p><p class="ch-src">Book Lektion 13 · Prof&#x27;s A2 lectures 19–21</p><nav class=ch-toc><a href="#ch113" data-sec="a13-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: modal verbs and the Nebensatz</a><a href="#ch113" data-sec="a13-body"><span class="fbadge" title="Fast path: cover this">F</span>What hurts? Saying where it hurts</a><a href="#ch113" data-sec="a13-doctor"><span class="fbadge" title="Fast path: cover this">F</span>At the doctor&#x27;s</a><a href="#ch113" data-sec="a13-seit"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: seit(dem) and bis</a><a href="#ch113" data-sec="a13-modal">Grammar: what modal verbs really mean</a><a href="#ch113" data-sec="a13-deshalb"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</a><a href="#ch113" data-sec="a13-zu"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: zu + infinitive (advice)</a><a href="#ch113" data-sec="a13-healthy">What I do for my health (from your lectures)</a><a href="#ch113" data-sec="a13-vocab">Vocabulary</a><a href="#ch113" data-sec="a13-trainer">Vocabulary trainer</a><a href="#ch113" data-sec="a13-translate">Translation practice</a><a href="#ch113" data-sec="a13-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a13-a1"><h2><span class="sec-n">13.1</span>★ A1 reminder: modal verbs and the Nebensatz</h2>
+<section class="sec" id="a13-a1"><h2><span class="sec-n">13.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: modal verbs and the Nebensatz</h2>
 <p class="lead">Two things from before that you need here:</p>
 <table class="gt phr">
 <tr><td><b>Modal verbs</b> (A1, Ch. 4)</td><td>modal in position 2, infinitive at the end: <de>Ich muss viel Wasser trinken.</de></td></tr>
@@ -4786,7 +4793,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 </table>
 </section>
 
-<section class="sec" id="a13-body"><h2><span class="sec-n">13.2</span>★ What hurts? Saying where it hurts</h2>
+<section class="sec" id="a13-body"><h2><span class="sec-n">13.2</span><span class="fbadge" title="Fast path: cover this">F</span>What hurts? Saying where it hurts</h2>
 <div class="objects">
 <div><m>der Kopf</m><span class="en">head</span></div>
 <div><m>der Hals</m><span class="en">throat, neck</span></div>
@@ -4821,7 +4828,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a13-doctor"><h2><span class="sec-n">13.3</span>★ At the doctor&#x27;s</h2>
+<section class="sec" id="a13-doctor"><h2><span class="sec-n">13.3</span><span class="fbadge" title="Fast path: cover this">F</span>At the doctor&#x27;s</h2>
 <div class="scroll">
 <table class="gt phr">
 <tr><th>Patient</th><th>Receptionist / Doctor</th></tr>
@@ -4836,7 +4843,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <p class="note">At reception you'll also hear: <de>Sind Sie zum ersten Mal hier?</de> · <de>Bei welcher Krankenkasse sind Sie versichert?</de> · <de>Haben Sie Ihre Versichertenkarte dabei?</de> · How often? <de>einmal / zweimal täglich</de> (per day), <de>wöchentlich</de> (weekly).</p>
 </section>
 
-<section class="sec" id="a13-seit"><h2><span class="sec-n">13.4</span>★ Grammar: seit(dem) and bis</h2>
+<section class="sec" id="a13-seit"><h2><span class="sec-n">13.4</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: seit(dem) and bis</h2>
 <p><b>seitdem</b> (since) and <b>bis</b> (until) are like weil: verb at the end.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -4884,7 +4891,7 @@ With a modal verb or Perfekt, the <b>conjugated</b> verb is last: <de>…, weil 
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a13-deshalb"><h2><span class="sec-n">13.6</span>★ Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</h2>
+<section class="sec" id="a13-deshalb"><h2><span class="sec-n">13.6</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: deshalb, deswegen, darum, daher (that&#x27;s why)</h2>
 <p class="lead">These 4 words mean the same: <b>that's why / so</b>. They give the <b>consequence</b>. Careful: they are <b>not</b> in position 0. They take position 1, so the verb comes <b>right after</b>.</p>
 <div class="scroll">
 <table class="gt pos">
@@ -4916,7 +4923,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a13-zu"><h2><span class="sec-n">13.7</span>★ Grammar: zu + infinitive (advice)</h2>
+<section class="sec" id="a13-zu"><h2><span class="sec-n">13.7</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: zu + infinitive (advice)</h2>
 <p class="lead">After some verbs, the second verb comes at the end with <b>zu</b>: <de>Ich rate dir, viel Wasser <b>zu trinken</b>.</de></p>
 <table class="gt phr">
 <tr><td><de>Ich rate dir, …</de></td><td><de>Ich rate dir, viel Wasser zu trinken.</de></td></tr>
@@ -4979,7 +4986,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a13-test"><h2><span class="sec-n">13.12</span>Lektion test</h2>
+<section class="sec" id="a13-test"><h2><span class="sec-n">13.12</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a13-test1"><div class="ex-h"><span class="ex-n">Exercise 13.9</span><h4>Lektion 13 test</h4></div>
 <ol class="items">
 <li>Mein Kopf <input class="gap" type="text" data-a="tut" style="width:5ch" aria-label="answer"> weh.</li>
@@ -5006,9 +5013,9 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch114" data-ch="114" data-title="Lektion 14 · Munich, clothes, Oktoberfest" hidden><header class="ch-head"><span class="ch-num">Lektion 14 · A2</span><h1>Munich, clothes, Oktoberfest</h1><p class="ch-de"><span>München und Mode</span></p><p class="ch-goal"><b>You will be able to:</b> Understand a weather forecast, shop for clothes and exchange them, talk about the Oktoberfest. Grammar: diminutives (-chen), welch- and dies-, jeder / alle / viele / wenige / einige.</p><p class="ch-src">Book Lektion 14 · Prof&#x27;s A2 lectures 22–25</p><nav class=ch-toc><a href="#ch114" data-sec="a14-a1">★ A1 reminder: the article endings</a><a href="#ch114" data-sec="a14-shop">★ In the clothes shop</a><a href="#ch114" data-sec="a14-welch">★ Grammar: welch- (which?) and dies- (this one)</a><a href="#ch114" data-sec="a14-jed">Grammar: jeder, alle, viele, wenige, einige</a><a href="#ch114" data-sec="a14-dim">Diminutives: -chen and -lein</a><a href="#ch114" data-sec="a14-oktober">Munich and the Oktoberfest (from your lectures)</a><a href="#ch114" data-sec="a14-vocab">Vocabulary</a><a href="#ch114" data-sec="a14-trainer">Vocabulary trainer</a><a href="#ch114" data-sec="a14-translate">Translation practice</a><a href="#ch114" data-sec="a14-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch114" data-ch="114" data-title="Lektion 14 · Munich, clothes, Oktoberfest" hidden><header class="ch-head"><span class="ch-num">Lektion 14 · A2</span><h1>Munich, clothes, Oktoberfest</h1><p class="ch-de"><span>München und Mode</span></p><p class="ch-goal"><b>You will be able to:</b> Understand a weather forecast, shop for clothes and exchange them, talk about the Oktoberfest. Grammar: diminutives (-chen), welch- and dies-, jeder / alle / viele / wenige / einige.</p><p class="ch-src">Book Lektion 14 · Prof&#x27;s A2 lectures 22–25</p><nav class=ch-toc><a href="#ch114" data-sec="a14-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the article endings</a><a href="#ch114" data-sec="a14-shop"><span class="fbadge" title="Fast path: cover this">F</span>In the clothes shop</a><a href="#ch114" data-sec="a14-welch"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: welch- (which?) and dies- (this one)</a><a href="#ch114" data-sec="a14-jed">Grammar: jeder, alle, viele, wenige, einige</a><a href="#ch114" data-sec="a14-dim">Diminutives: -chen and -lein</a><a href="#ch114" data-sec="a14-oktober">Munich and the Oktoberfest (from your lectures)</a><a href="#ch114" data-sec="a14-vocab">Vocabulary</a><a href="#ch114" data-sec="a14-trainer">Vocabulary trainer</a><a href="#ch114" data-sec="a14-translate">Translation practice</a><a href="#ch114" data-sec="a14-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a14-a1"><h2><span class="sec-n">14.1</span>★ A1 reminder: the article endings</h2>
+<section class="sec" id="a14-a1"><h2><span class="sec-n">14.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the article endings</h2>
 <p class="lead">Everything in this Lektion uses the endings of <b>der / das / die</b>. If you know them, you know welch-, dies- and jed-.</p>
 <div class="scroll">
 <table class="gt">
@@ -5021,7 +5028,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="box mem"><b class="box-t">The trick of this Lektion</b>Take the <b>last letter</b> of der / das / die / den / dem and stick it on: welch<b>er</b>, dies<b>es</b>, jed<b>e</b>, welch<b>en</b>, dies<b>em</b>.</div>
 </section>
 
-<section class="sec" id="a14-shop"><h2><span class="sec-n">14.2</span>★ In the clothes shop</h2>
+<section class="sec" id="a14-shop"><h2><span class="sec-n">14.2</span><span class="fbadge" title="Fast path: cover this">F</span>In the clothes shop</h2>
 <div class="scroll">
 <table class="gt phr">
 <tr><th>Shop assistant</th><th>Customer</th></tr>
@@ -5051,7 +5058,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a14-welch"><h2><span class="sec-n">14.3</span>★ Grammar: welch- (which?) and dies- (this one)</h2>
+<section class="sec" id="a14-welch"><h2><span class="sec-n">14.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: welch- (which?) and dies- (this one)</h2>
 <div class="scroll">
 <table class="gt">
 <tr><th></th><th><m>der Pullover</m></th><th><n>das Modell</n></th><th><f>die Jacke</f></th><th><pl>die Jeans</pl></th></tr>
@@ -5173,7 +5180,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a14-test"><h2><span class="sec-n">14.10</span>Lektion test</h2>
+<section class="sec" id="a14-test"><h2><span class="sec-n">14.10</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a14-test1"><div class="ex-h"><span class="ex-n">Exercise 14.8</span><h4>Lektion 14 test</h4></div>
 <ol class="items">
 <li><input class="gap" type="text" data-a="Welcher" style="width:9ch" aria-label="answer"> Pullover gefällt dir?</li>
@@ -5200,9 +5207,9 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch115" data-ch="115" data-title="Lektion 15 · Vienna, films, festivals" hidden><header class="ch-head"><span class="ch-num">Lektion 15 · A2</span><h1>Vienna, films, festivals</h1><p class="ch-de"><span>Wien und Kultur</span></p><p class="ch-goal"><b>You will be able to:</b> Ask politely (indirect questions), ask for and give directions in detail, talk about trips, films and festivals. Grammar: indirect questions with ob and question words, time before place in the sentence, all the prepositions, hin- / her-, rein / raus.</p><p class="ch-src">Book Lektion 15 · Prof&#x27;s A2 lectures 26–28</p><nav class=ch-toc><a href="#ch115" data-sec="a15-a1">★ A1 reminder: directions and prepositions</a><a href="#ch115" data-sec="a15-ob">★ Grammar: indirect questions (ob, wo, wann…)</a><a href="#ch115" data-sec="a15-order">Grammar: time before place</a><a href="#ch115" data-sec="a15-way">★ Directions in detail</a><a href="#ch115" data-sec="a15-vienna">Vienna, festivals and your favourite film</a><a href="#ch115" data-sec="a15-vocab">Vocabulary</a><a href="#ch115" data-sec="a15-trainer">Vocabulary trainer</a><a href="#ch115" data-sec="a15-translate">Translation practice</a><a href="#ch115" data-sec="a15-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch115" data-ch="115" data-title="Lektion 15 · Vienna, films, festivals" hidden><header class="ch-head"><span class="ch-num">Lektion 15 · A2</span><h1>Vienna, films, festivals</h1><p class="ch-de"><span>Wien und Kultur</span></p><p class="ch-goal"><b>You will be able to:</b> Ask politely (indirect questions), ask for and give directions in detail, talk about trips, films and festivals. Grammar: indirect questions with ob and question words, time before place in the sentence, all the prepositions, hin- / her-, rein / raus.</p><p class="ch-src">Book Lektion 15 · Prof&#x27;s A2 lectures 26–28</p><nav class=ch-toc><a href="#ch115" data-sec="a15-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: directions and prepositions</a><a href="#ch115" data-sec="a15-ob"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: indirect questions (ob, wo, wann…)</a><a href="#ch115" data-sec="a15-order">Grammar: time before place</a><a href="#ch115" data-sec="a15-way"><span class="fbadge" title="Fast path: cover this">F</span>Directions in detail</a><a href="#ch115" data-sec="a15-vienna">Vienna, festivals and your favourite film</a><a href="#ch115" data-sec="a15-vocab">Vocabulary</a><a href="#ch115" data-sec="a15-trainer">Vocabulary trainer</a><a href="#ch115" data-sec="a15-translate">Translation practice</a><a href="#ch115" data-sec="a15-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a15-a1"><h2><span class="sec-n">15.1</span>★ A1 reminder: directions and prepositions</h2>
+<section class="sec" id="a15-a1"><h2><span class="sec-n">15.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: directions and prepositions</h2>
 <p class="lead">From A1 (Chapter 8): <de>Wie komme ich zum Bahnhof?</de> – <de>Gehen Sie geradeaus, dann links.</de> Here is the full list of prepositions by case. This is a very useful page to review.</p>
 <div class="scroll">
 <table class="gt">
@@ -5213,7 +5220,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="box mem"><b class="box-t">Songs to memorise</b>Accusative: "<b>DOGFUB</b>" (durch, ohne, gegen, für, um, bis). Dative: "<b>aus-bei-mit-nach-seit-von-zu</b>". Contractions: <de>zum, zur, beim, vom, im, am, ins, ans</de>.</div>
 </section>
 
-<section class="sec" id="a15-ob"><h2><span class="sec-n">15.2</span>★ Grammar: indirect questions (ob, wo, wann…)</h2>
+<section class="sec" id="a15-ob"><h2><span class="sec-n">15.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: indirect questions (ob, wo, wann…)</h2>
 <p class="lead">An indirect question is a question inside a sentence. It's more <b>polite</b>: <de>Können Sie mir sagen, wo der Treffpunkt ist?</de> And like weil and dass, the verb goes to the <b>end</b>.</p>
 <h3>1. Yes/no question → ob</h3>
 <div class="scroll">
@@ -5267,7 +5274,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="box mem"><b class="box-t">Memory word: TeKaMoLo</b><b>Te</b>mporal (when) – <b>Ka</b>usal (why) – <b>Mo</b>dal (how) – <b>Lo</b>kal (where): <de>Ich fahre <b>morgen</b> <b>wegen der Arbeit</b> <b>mit dem Zug</b> <b>nach Wien</b>.</de> For now, just remember: <b>when before where</b>.</div>
 </section>
 
-<section class="sec" id="a15-way"><h2><span class="sec-n">15.4</span>★ Directions in detail</h2>
+<section class="sec" id="a15-way"><h2><span class="sec-n">15.4</span><span class="fbadge" title="Fast path: cover this">F</span>Directions in detail</h2>
 <table class="gt phr">
 <tr><td>Ask</td><td><de>Entschuldigung, können Sie mir helfen?</de> · <de>Kennen Sie sich hier aus?</de> · <de>Wie komme ich zum Wien Museum?</de> · <de>Ich habe mich verlaufen.</de></td></tr>
 <tr><td>Answer</td><td><de>Ja, natürlich. Wohin wollen Sie denn?</de> · <de>Fahren Sie bis zum / zur … Nehmen Sie dort …</de> · <de>Dann sind Sie gleich beim / bei der …</de></td></tr>
@@ -5364,7 +5371,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a15-test"><h2><span class="sec-n">15.9</span>Lektion test</h2>
+<section class="sec" id="a15-test"><h2><span class="sec-n">15.9</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a15-test1"><div class="ex-h"><span class="ex-n">Exercise 15.8</span><h4>Lektion 15 test</h4></div>
 <ol class="items">
 <li>Ich weiß nicht, <input class="gap" type="text" data-a="ob" style="width:4ch" aria-label="answer"> das Museum offen ist.</li>
@@ -5391,9 +5398,9 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch116" data-ch="116" data-title="Lektion 16 · Training or university?" hidden><header class="ch-head"><span class="ch-num">Lektion 16 · A2</span><h1>Training or university?</h1><p class="ch-de"><span>Ausbildung oder Studium?</span></p><p class="ch-goal"><b>You will be able to:</b> Understand the German school system, talk about training and jobs, give a short presentation, talk about dreams and give advice. Grammar: Konjunktiv II (hätte, wäre, würde, könnte…), the genitive, relative clauses.</p><p class="ch-src">Book Lektion 16 · Prof&#x27;s A2 lectures 29–31</p><nav class=ch-toc><a href="#ch116" data-sec="a16-a1">★ A1 reminder: the Präteritum of haben, sein, modal verbs</a><a href="#ch116" data-sec="a16-k2">★ Grammar: Konjunktiv II (would, could, should)</a><a href="#ch116" data-sec="a16-rel">★ Grammar: relative clauses (the man who…)</a><a href="#ch116" data-sec="a16-gen">Grammar: the genitive (des Vaters)</a><a href="#ch116" data-sec="a16-school">The German school system and presenting</a><a href="#ch116" data-sec="a16-vocab">Vocabulary</a><a href="#ch116" data-sec="a16-trainer">Vocabulary trainer</a><a href="#ch116" data-sec="a16-translate">Translation practice</a><a href="#ch116" data-sec="a16-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch116" data-ch="116" data-title="Lektion 16 · Training or university?" hidden><header class="ch-head"><span class="ch-num">Lektion 16 · A2</span><h1>Training or university?</h1><p class="ch-de"><span>Ausbildung oder Studium?</span></p><p class="ch-goal"><b>You will be able to:</b> Understand the German school system, talk about training and jobs, give a short presentation, talk about dreams and give advice. Grammar: Konjunktiv II (hätte, wäre, würde, könnte…), the genitive, relative clauses.</p><p class="ch-src">Book Lektion 16 · Prof&#x27;s A2 lectures 29–31</p><nav class=ch-toc><a href="#ch116" data-sec="a16-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the Präteritum of haben, sein, modal verbs</a><a href="#ch116" data-sec="a16-k2"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Konjunktiv II (would, could, should)</a><a href="#ch116" data-sec="a16-rel"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: relative clauses (the man who…)</a><a href="#ch116" data-sec="a16-gen">Grammar: the genitive (des Vaters)</a><a href="#ch116" data-sec="a16-school">The German school system and presenting</a><a href="#ch116" data-sec="a16-vocab">Vocabulary</a><a href="#ch116" data-sec="a16-trainer">Vocabulary trainer</a><a href="#ch116" data-sec="a16-translate">Translation practice</a><a href="#ch116" data-sec="a16-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a16-a1"><h2><span class="sec-n">16.1</span>★ A1 reminder: the Präteritum of haben, sein, modal verbs</h2>
+<section class="sec" id="a16-a1"><h2><span class="sec-n">16.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: the Präteritum of haben, sein, modal verbs</h2>
 <p class="lead">Konjunktiv II is built from the Präteritum (Lektion 12). Look: you just add an <b>umlaut</b>.</p>
 <div class="scroll">
 <table class="gt">
@@ -5411,7 +5418,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="box mem"><b class="box-t">So that's where möchte comes from!</b>You've been using a Konjunktiv II since A1: <de>ich möchte</de> = "I would like". Same with <de>ich hätte gern</de> (Lektion 3, shopping).</div>
 </section>
 
-<section class="sec" id="a16-k2"><h2><span class="sec-n">16.2</span>★ Grammar: Konjunktiv II (would, could, should)</h2>
+<section class="sec" id="a16-k2"><h2><span class="sec-n">16.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: Konjunktiv II (would, could, should)</h2>
 <div class="scroll">
 <table class="gt conj">
 <tr><th></th><th>haben</th><th>sein</th><th>werden</th><th>können</th><th>müssen</th><th>sollen</th></tr>
@@ -5457,7 +5464,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a16-rel"><h2><span class="sec-n">16.3</span>★ Grammar: relative clauses (the man who…)</h2>
+<section class="sec" id="a16-rel"><h2><span class="sec-n">16.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: relative clauses (the man who…)</h2>
 <p class="lead">A relative clause explains a noun: <i>the man <b>who</b> is very rich</i>. In German the relative pronoun looks like <b>der / das / die</b>, and the verb goes to the <b>end</b>.</p>
 <div class="scroll">
 <table class="gt">
@@ -5576,7 +5583,7 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a16-test"><h2><span class="sec-n">16.9</span>Lektion test</h2>
+<section class="sec" id="a16-test"><h2><span class="sec-n">16.9</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a16-test1"><div class="ex-h"><span class="ex-n">Exercise 16.8</span><h4>Lektion 16 test</h4></div>
 <ol class="items">
 <li>haben → ich <input class="gap" type="text" data-a="hätte|haette" style="width:8ch" aria-label="answer"></li>
@@ -5603,9 +5610,9 @@ Overview: <b>denn</b> (pos. 0, cause) · <b>weil</b> (verb at end, cause) · <b>
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch117" data-ch="117" data-title="Lektion 17 · Applying for jobs" hidden><header class="ch-head"><span class="ch-num">Lektion 17 · A2</span><h1>Applying for jobs</h1><p class="ch-de"><span>Bewerbung und Beruf</span></p><p class="ch-goal"><b>You will be able to:</b> Describe your education and career path, talk about your interests and preferences, apply for an internship, describe a company and its history. Grammar: the passive (present and Präteritum).</p><p class="ch-src">Book Lektion 17 · Prof&#x27;s A2 lectures 32–33</p><nav class=ch-toc><a href="#ch117" data-sec="a17-a1">★ A1 reminder: werden and the participle</a><a href="#ch117" data-sec="a17-cv">★ Describing your education and career</a><a href="#ch117" data-sec="a17-passiv">★ Grammar: the passive</a><a href="#ch117" data-sec="a17-vocab">Vocabulary</a><a href="#ch117" data-sec="a17-trainer">Vocabulary trainer</a><a href="#ch117" data-sec="a17-translate">Translation practice</a><a href="#ch117" data-sec="a17-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch117" data-ch="117" data-title="Lektion 17 · Applying for jobs" hidden><header class="ch-head"><span class="ch-num">Lektion 17 · A2</span><h1>Applying for jobs</h1><p class="ch-de"><span>Bewerbung und Beruf</span></p><p class="ch-goal"><b>You will be able to:</b> Describe your education and career path, talk about your interests and preferences, apply for an internship, describe a company and its history. Grammar: the passive (present and Präteritum).</p><p class="ch-src">Book Lektion 17 · Prof&#x27;s A2 lectures 32–33</p><nav class=ch-toc><a href="#ch117" data-sec="a17-a1"><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: werden and the participle</a><a href="#ch117" data-sec="a17-cv"><span class="fbadge" title="Fast path: cover this">F</span>Describing your education and career</a><a href="#ch117" data-sec="a17-passiv"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the passive</a><a href="#ch117" data-sec="a17-vocab">Vocabulary</a><a href="#ch117" data-sec="a17-trainer">Vocabulary trainer</a><a href="#ch117" data-sec="a17-translate">Translation practice</a><a href="#ch117" data-sec="a17-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a17-a1"><h2><span class="sec-n">17.1</span>★ A1 reminder: werden and the participle</h2>
+<section class="sec" id="a17-a1"><h2><span class="sec-n">17.1</span><span class="fbadge" title="Fast path: cover this">F</span>A1 reminder: werden and the participle</h2>
 <p class="lead">The passive is built with <b>werden</b> + <b>participle</b> (the Perfekt participle from A1: gemacht, gegründet, produziert…).</p>
 <div class="two">
 <table class="gt conj">
@@ -5625,7 +5632,7 @@ In the passive you mostly need <b>wird / werden</b> and <b>wurde / wurden</b>.</
 </div>
 </section>
 
-<section class="sec" id="a17-cv"><h2><span class="sec-n">17.2</span>★ Describing your education and career</h2>
+<section class="sec" id="a17-cv"><h2><span class="sec-n">17.2</span><span class="fbadge" title="Fast path: cover this">F</span>Describing your education and career</h2>
 <table class="gt phr">
 <tr><td><de>Mit 6 Jahren bin ich in die Grundschule gegangen.</de></td><td>At 6 I started primary school.</td></tr>
 <tr><td><de>Dann bin ich aufs Gymnasium gewechselt / gekommen.</de></td><td>Then I moved to secondary school.</td></tr>
@@ -5674,7 +5681,7 @@ In the passive you mostly need <b>wird / werden</b> and <b>wurde / wurden</b>.</
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a17-passiv"><h2><span class="sec-n">17.3</span>★ Grammar: the passive</h2>
+<section class="sec" id="a17-passiv"><h2><span class="sec-n">17.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: the passive</h2>
 <p class="lead">Active: we say <b>who</b> does it. Passive: we say <b>what is done</b>, and who does it is not important (or unknown).</p>
 <div class="scroll">
 <table class="gt phr">
@@ -5770,7 +5777,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a17-test"><h2><span class="sec-n">17.7</span>Lektion test</h2>
+<section class="sec" id="a17-test"><h2><span class="sec-n">17.7</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a17-test1"><div class="ex-h"><span class="ex-n">Exercise 17.8</span><h4>Lektion 17 test</h4></div>
 <ol class="items">
 <li>Ich bewerbe <input class="gap" type="text" data-a="mich" style="width:6ch" aria-label="answer"> um ein Praktikum.</li>
@@ -5797,9 +5804,9 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch118" data-ch="118" data-title="Lektion 18 · Holidays" hidden><header class="ch-head"><span class="ch-num">Lektion 18 · A2</span><h1>Holidays</h1><p class="ch-de"><span>Urlaub und Reisen</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about holidays, accommodation and nature, compare places, describe a holiday in a structured way. Grammar: comparisons (genauso … wie, nicht so … wie, -er als), wenn and als for time.</p><p class="ch-src">Book Lektion 18</p><nav class=ch-toc><a href="#ch118" data-sec="a18-a1">★ Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</a><a href="#ch118" data-sec="a18-comp">★ Grammar: comparisons</a><a href="#ch118" data-sec="a18-wenn">★ Grammar: wenn and als for time</a><a href="#ch118" data-sec="a18-holiday">★ Describing a holiday</a><a href="#ch118" data-sec="a18-vocab">Vocabulary</a><a href="#ch118" data-sec="a18-trainer">Vocabulary trainer</a><a href="#ch118" data-sec="a18-translate">Translation practice</a><a href="#ch118" data-sec="a18-test">Lektion test</a></nav></header>
+</div><div class="view" id="ch118" data-ch="118" data-title="Lektion 18 · Holidays" hidden><header class="ch-head"><span class="ch-num">Lektion 18 · A2</span><h1>Holidays</h1><p class="ch-de"><span>Urlaub und Reisen</span></p><p class="ch-goal"><b>You will be able to:</b> Talk about holidays, accommodation and nature, compare places, describe a holiday in a structured way. Grammar: comparisons (genauso … wie, nicht so … wie, -er als), wenn and als for time.</p><p class="ch-src">Book Lektion 18</p><nav class=ch-toc><a href="#ch118" data-sec="a18-a1"><span class="fbadge" title="Fast path: cover this">F</span>Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</a><a href="#ch118" data-sec="a18-comp"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparisons</a><a href="#ch118" data-sec="a18-wenn"><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn and als for time</a><a href="#ch118" data-sec="a18-holiday"><span class="fbadge" title="Fast path: cover this">F</span>Describing a holiday</a><a href="#ch118" data-sec="a18-vocab">Vocabulary</a><a href="#ch118" data-sec="a18-trainer">Vocabulary trainer</a><a href="#ch118" data-sec="a18-translate">Translation practice</a><a href="#ch118" data-sec="a18-test"><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</a></nav></header>
 
-<section class="sec" id="a18-a1"><h2><span class="sec-n">18.1</span>★ Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</h2>
+<section class="sec" id="a18-a1"><h2><span class="sec-n">18.1</span><span class="fbadge" title="Fast path: cover this">F</span>Reminder: comparing (Lektion 10) and wenn / als (Lektion 12)</h2>
 <p class="lead">This last Lektion repeats two important things. If you know them, this is easy revision.</p>
 <table class="gt phr">
 <tr><td>comparative</td><td><de>billig → billiger als</de> · <de>gesund → gesünder als</de> · <de>gut → besser als</de> · <de>viel → mehr als</de> · <de>gern → lieber als</de></td></tr>
@@ -5807,7 +5814,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 </table>
 </section>
 
-<section class="sec" id="a18-comp"><h2><span class="sec-n">18.2</span>★ Grammar: comparisons</h2>
+<section class="sec" id="a18-comp"><h2><span class="sec-n">18.2</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: comparisons</h2>
 <h3>Something is equal / not equal → wie</h3>
 <table class="gt phr">
 <tr><td><b>(genau)so + adjective + wie</b></td><td><de>Immer mehr Deutsche verbringen ihren Urlaub genauso gern in Deutschland wie im Ausland.</de></td></tr>
@@ -5845,7 +5852,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a18-wenn"><h2><span class="sec-n">18.3</span>★ Grammar: wenn and als for time</h2>
+<section class="sec" id="a18-wenn"><h2><span class="sec-n">18.3</span><span class="fbadge" title="Fast path: cover this">F</span>Grammar: wenn and als for time</h2>
 <div class="scroll">
 <table class="gt">
 <tr><th>Situation</th><th>Word</th><th>Example</th></tr>
@@ -5869,7 +5876,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <p class="note">Item 6: "jeden Sommer" sounds repeated, but "als ich klein war" is <b>one period</b> of your life → als.</p>
 </section>
 
-<section class="sec" id="a18-holiday"><h2><span class="sec-n">18.4</span>★ Describing a holiday</h2>
+<section class="sec" id="a18-holiday"><h2><span class="sec-n">18.4</span><span class="fbadge" title="Fast path: cover this">F</span>Describing a holiday</h2>
 <table class="gt phr">
 <tr><td><b>When?</b></td><td><de>Seit drei Tagen sind wir in …</de> (seit + present tense!)</td></tr>
 <tr><td><b>Where?</b></td><td><de>Hier in … ist es wirklich schön / klasse / großartig.</de></td></tr>
@@ -5908,7 +5915,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="a18-test"><h2><span class="sec-n">18.8</span>Lektion test</h2>
+<section class="sec" id="a18-test"><h2><span class="sec-n">18.8</span><span class="fbadge" title="Fast path: cover this">F</span>Lektion test</h2>
 <div class="ex test" id="a18-test1"><div class="ex-h"><span class="ex-n">Exercise 18.6</span><h4>Lektion 18 test</h4></div>
 <ol class="items">
 <li>Die Berge sind höher <span class="ch" data-a="0"><button type="button">als</button><button type="button">wie</button></span> die Hügel.</li>
@@ -5935,9 +5942,9 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-</div><div class="view" id="ch119" data-ch="119" data-title="Ready for B1 · Ready for B1?" hidden><header class="ch-head"><span class="ch-num">Ready for B1 · A2</span><h1>Ready for B1?</h1><p class="ch-de"><span>Abschlusstest A2</span></p><p class="ch-goal"><b>You will be able to:</b> Check that you master the A2 grammar you&#x27;ll need from the first B1 class, learn the irregular verbs, and know exactly what to revise.</p><p class="ch-src">All of A2 · DaF kompakt neu, verb list A1 + A2</p><nav class=ch-toc><a href="#ch119" data-sec="b1-how">★ How to use this test</a><a href="#ch119" data-sec="b1-cases">Part 1: cases, articles and adjectives</a><a href="#ch119" data-sec="b1-verbs">Part 2: verbs and tenses</a><a href="#ch119" data-sec="b1-sentences">Part 3: sentence structure</a><a href="#ch119" data-sec="b1-write">Part 4: write and translate</a><a href="#ch119" data-sec="b1-verbs-list">★ The irregular verbs (A1 + A2)</a><a href="#ch119" data-sec="b1-trainer">Verb trainer</a><a href="#ch119" data-sec="b1-cando">Checklist: I can …</a></nav></header>
+</div><div class="view" id="ch119" data-ch="119" data-title="Ready for B1 · Ready for B1?" hidden><header class="ch-head"><span class="ch-num">Ready for B1 · A2</span><h1>Ready for B1?</h1><p class="ch-de"><span>Abschlusstest A2</span></p><p class="ch-goal"><b>You will be able to:</b> Check that you master the A2 grammar you&#x27;ll need from the first B1 class, learn the irregular verbs, and know exactly what to revise.</p><p class="ch-src">All of A2 · DaF kompakt neu, verb list A1 + A2</p><nav class=ch-toc><a href="#ch119" data-sec="b1-how"><span class="fbadge" title="Fast path: cover this">F</span>How to use this test</a><a href="#ch119" data-sec="b1-cases"><span class="fbadge" title="Fast path: cover this">F</span>Part 1: cases, articles and adjectives</a><a href="#ch119" data-sec="b1-verbs"><span class="fbadge" title="Fast path: cover this">F</span>Part 2: verbs and tenses</a><a href="#ch119" data-sec="b1-sentences"><span class="fbadge" title="Fast path: cover this">F</span>Part 3: sentence structure</a><a href="#ch119" data-sec="b1-write"><span class="fbadge" title="Fast path: cover this">F</span>Part 4: write and translate</a><a href="#ch119" data-sec="b1-verbs-list">The irregular verbs (A1 + A2)</a><a href="#ch119" data-sec="b1-trainer">Verb trainer</a><a href="#ch119" data-sec="b1-cando">Checklist: I can …</a></nav></header>
 
-<section class="sec" id="b1-how"><h2><span class="sec-n">B1.1</span>★ How to use this test</h2>
+<section class="sec" id="b1-how"><h2><span class="sec-n">B1.1</span><span class="fbadge" title="Fast path: cover this">F</span>How to use this test</h2>
 <p class="lead">Do the 4 parts below <b>without looking back</b>. Each part has 20 points. After each part, check which questions you got wrong: the number in brackets tells you which Lektion to revise, e.g. <b>(L11)</b>.</p>
 <table class="gt phr">
 <tr><td><b>16–20</b> points</td><td>Solid. You're ready for B1 on this topic.</td></tr>
@@ -5947,7 +5954,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="box tip"><b class="box-t">What B1 will build on</b>From the first B1 lessons your teacher will expect: the <b>cases</b> (accusative, dative), <b>Nebensätze</b> (weil, dass, wenn, als, ob, relative clauses), the <b>Perfekt and Präteritum</b>, <b>Konjunktiv II</b> and the <b>passive</b>. These are exactly the 4 parts of this test.</div>
 </section>
 
-<section class="sec" id="b1-cases"><h2><span class="sec-n">B1.2</span>Part 1: cases, articles and adjectives</h2>
+<section class="sec" id="b1-cases"><h2><span class="sec-n">B1.2</span><span class="fbadge" title="Fast path: cover this">F</span>Part 1: cases, articles and adjectives</h2>
 <div class="ex test" id="b1-t1"><div class="ex-h"><span class="ex-n">Exercise B1.1</span><h4>Part 1 · cases</h4></div>
 <ol class="items">
 <li>Ich habe <span class="ch" data-a="1"><button type="button">ein</button><button type="button">einen</button></span> Bruder. <span class="en">(A1)</span></li>
@@ -5974,7 +5981,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="b1-verbs"><h2><span class="sec-n">B1.3</span>Part 2: verbs and tenses</h2>
+<section class="sec" id="b1-verbs"><h2><span class="sec-n">B1.3</span><span class="fbadge" title="Fast path: cover this">F</span>Part 2: verbs and tenses</h2>
 <div class="ex test" id="b1-t2"><div class="ex-h"><span class="ex-n">Exercise B1.2</span><h4>Part 2 · verbs</h4></div>
 <ol class="items">
 <li>Gestern <input class="gap" type="text" data-a="habe" style="width:6ch" aria-label="answer"> ich Deutsch gelernt. <span class="en">(A1)</span></li>
@@ -6001,7 +6008,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="b1-sentences"><h2><span class="sec-n">B1.4</span>Part 3: sentence structure</h2>
+<section class="sec" id="b1-sentences"><h2><span class="sec-n">B1.4</span><span class="fbadge" title="Fast path: cover this">F</span>Part 3: sentence structure</h2>
 <div class="ex test" id="b1-t3"><div class="ex-h"><span class="ex-n">Exercise B1.3</span><h4>Part 3 · sentences</h4></div>
 <ol class="items">
 <li>Ich bleibe zu Hause, weil ich krank <span class="ch" data-a="0"><button type="button">bin</button><button type="button">bin ich</button></span>. <span class="en">(L11)</span></li>
@@ -6028,7 +6035,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="b1-write"><h2><span class="sec-n">B1.5</span>Part 4: write and translate</h2>
+<section class="sec" id="b1-write"><h2><span class="sec-n">B1.5</span><span class="fbadge" title="Fast path: cover this">F</span>Part 4: write and translate</h2>
 <div class="ex" id="b1-t4"><div class="ex-h"><span class="ex-n">Exercise B1.4</span><h4>Part 4 · translation</h4></div>
 <ol class="items">
 <li><div class="tr" data-dir="en" data-q="Thank you for your invitation, but unfortunately I can&#x27;t come." data-a="Vielen Dank für deine Einladung, aber leider kann ich nicht kommen.||Danke für deine Einladung, aber ich kann leider nicht kommen.||Vielen Dank für deine Einladung, aber ich kann leider nicht kommen."></div></li>
@@ -6046,7 +6053,7 @@ The person who does it can be added with <b>von + dative</b>, but usually we lea
 <div class="ex-bar"></div></div>
 </section>
 
-<section class="sec" id="b1-verbs-list"><h2><span class="sec-n">B1.6</span>★ The irregular verbs (A1 + A2)</h2>
+<section class="sec" id="b1-verbs-list"><h2><span class="sec-n">B1.6</span>The irregular verbs (A1 + A2)</h2>
 <p class="lead">This is the verb list from the end of your book. Learn the <b>★ ones</b> first: they come up all the time in B1 (Präteritum in texts, Perfekt in speaking). The trainer below can quiz you on them, and they're in the Anki deck.</p>
 <div class="box mem"><b class="box-t">How to learn them</b>Say them like a little song, always in 3 parts: <de>gehen – ging – ist gegangen</de>. Learn 10 a day. Notice the families: <b>ei → ie → ie</b> (bleiben – blieb – geblieben, schreiben – schrieb – geschrieben), <b>i → a → u</b> (trinken – trank – getrunken, singen – sang – gesungen), <b>e → a → o</b> (sprechen – sprach – gesprochen, helfen – half – geholfen).</div>
 <div class="vsec"><h4>The 3 most important</h4><div class="vrows"><div class="vr star"><div class="vde"><de>sein – war – ist gewesen</de></div><div class="ven">to be</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>haben – hatte – hat gehabt</de></div><div class="ven">to have</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>werden – wurde – ist geworden</de></div><div class="ven">to become</div><div class="vex"></div></div></div></div><div class="vsec"><h4>Irregular verbs with sein (movement / change)</h4><div class="vrows"><div class="vr star"><div class="vde"><de>gehen – ging – ist gegangen</de></div><div class="ven">to go</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>kommen – kam – ist gekommen</de></div><div class="ven">to come</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>fahren – fuhr – ist gefahren</de></div><div class="ven">to drive, go</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>fliegen – flog – ist geflogen</de></div><div class="ven">to fly</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>laufen – lief – ist gelaufen</de></div><div class="ven">to run, walk</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>bleiben – blieb – ist geblieben</de></div><div class="ven">to stay</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>steigen – stieg – ist gestiegen</de></div><div class="ven">to climb, rise</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>sterben – starb – ist gestorben</de></div><div class="ven">to die</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>wachsen – wuchs – ist gewachsen</de></div><div class="ven">to grow</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>umziehen – zog um – ist umgezogen</de></div><div class="ven">to move house</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>rennen – rannte – ist gerannt</de></div><div class="ven">to run<span class="vnote">mixed verb</span></div><div class="vex"></div></div><div class="vr"><div class="vde"><de>schwimmen – schwamm – ist geschwommen</de></div><div class="ven">to swim</div><div class="vex"></div></div></div></div><div class="vsec"><h4>Irregular verbs with haben</h4><div class="vrows"><div class="vr star"><div class="vde"><de>beginnen – begann – hat begonnen</de></div><div class="ven">to begin</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>bieten – bot – hat geboten</de></div><div class="ven">to offer</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>bitten – bat – hat gebeten</de></div><div class="ven">to ask (for)</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>empfehlen – empfahl – hat empfohlen</de></div><div class="ven">to recommend</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>essen – aß – hat gegessen</de></div><div class="ven">to eat</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>finden – fand – hat gefunden</de></div><div class="ven">to find</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>geben – gab – hat gegeben</de></div><div class="ven">to give</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>genießen – genoss – hat genossen</de></div><div class="ven">to enjoy</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>halten – hielt – hat gehalten</de></div><div class="ven">to hold, stop</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>hängen – hing – hat gehangen</de></div><div class="ven">to hang (be hanging)</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>heißen – hieß – hat geheißen</de></div><div class="ven">to be called</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>helfen – half – hat geholfen</de></div><div class="ven">to help</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>lassen – ließ – hat gelassen</de></div><div class="ven">to let, leave</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>leihen – lieh – hat geliehen</de></div><div class="ven">to lend</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>liegen – lag – hat gelegen</de></div><div class="ven">to lie</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>nehmen – nahm – hat genommen</de></div><div class="ven">to take</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>rufen – rief – hat gerufen</de></div><div class="ven">to call</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>schlafen – schlief – hat geschlafen</de></div><div class="ven">to sleep</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>schließen – schloss – hat geschlossen</de></div><div class="ven">to close</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>schreiben – schrieb – hat geschrieben</de></div><div class="ven">to write</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>sehen – sah – hat gesehen</de></div><div class="ven">to see</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>singen – sang – hat gesungen</de></div><div class="ven">to sing</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>sitzen – saß – hat gesessen</de></div><div class="ven">to sit</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>sprechen – sprach – hat gesprochen</de></div><div class="ven">to speak</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>stehen – stand – hat gestanden</de></div><div class="ven">to stand</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>stehlen – stahl – hat gestohlen</de></div><div class="ven">to steal</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>tragen – trug – hat getragen</de></div><div class="ven">to carry, wear</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>treffen – traf – hat getroffen</de></div><div class="ven">to meet</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>trinken – trank – hat getrunken</de></div><div class="ven">to drink</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>tun – tat – hat getan</de></div><div class="ven">to do</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>vergessen – vergaß – hat vergessen</de></div><div class="ven">to forget</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>verlieren – verlor – hat verloren</de></div><div class="ven">to lose</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>ziehen – zog – hat gezogen</de></div><div class="ven">to pull</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>brechen – brach – hat gebrochen</de></div><div class="ven">to break</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>fangen – fing – hat gefangen</de></div><div class="ven">to catch</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>heben – hob – hat gehoben</de></div><div class="ven">to lift</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>messen – maß – hat gemessen</de></div><div class="ven">to measure</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>raten – riet – hat geraten</de></div><div class="ven">to advise</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>schlagen – schlug – hat geschlagen</de></div><div class="ven">to hit</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>streiten – stritt – hat gestritten</de></div><div class="ven">to argue</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>überweisen – überwies – hat überwiesen</de></div><div class="ven">to transfer (money)</div><div class="vex"></div></div></div></div><div class="vsec"><h4>Mixed verbs (vowel change + -te)</h4><div class="vrows"><div class="vr star"><div class="vde"><de>bringen – brachte – hat gebracht</de></div><div class="ven">to bring</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>denken – dachte – hat gedacht</de></div><div class="ven">to think</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>kennen – kannte – hat gekannt</de></div><div class="ven">to know (a person)</div><div class="vex"></div></div><div class="vr star"><div class="vde"><de>wissen – wusste – hat gewusst</de></div><div class="ven">to know (a fact)</div><div class="vex"></div></div><div class="vr"><div class="vde"><de>brennen – brannte – hat gebrannt</de></div><div class="ven">to burn</div><div class="vex"></div></div></div></div>
